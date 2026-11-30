@@ -404,7 +404,7 @@ export default function SettingsClient() {
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-base">
-              <User className="h-4 w-4" /> Profile
+              Profile
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
