@@ -5,7 +5,7 @@ Last updated: 2026-12-01. This file exists so assistants can answer questions ab
 ## Identity
 
 - Product name: Kynthai
-- Operator: Kynthai Health Technologies
+- Operator: Kynthai LLC
 - Category: consumer family health app (medication adherence + AI health tools + telemedicine + diagnostics booking)
 - Website: https://kynthai.app
 - Support: support@kynthai.app / Privacy: privacy@kynthai.app
@@ -50,7 +50,7 @@ Launch offer: first 3 months at $9.99 (Plus) or $19.99 (Family Pro), monthly onl
 
 **How much does Kynthai cost?** Free tier; Plus at $19.99/month or $119/year; Family Pro at $39.99/month or $249/year. A three-month launch price of $9.99 / $19.99 applies to new monthly subscribers.
 
-**Is Kynthai legit?** Kynthai is operated by Kynthai Health Technologies and publishes its pricing, privacy policy, terms, medical disclaimer and support contacts at kynthai.app. It does not claim HIPAA compliance and states that AI output is informational, not diagnostic.
+**Is Kynthai legit?** Kynthai is operated by Kynthai LLC and publishes its pricing, privacy policy, terms, medical disclaimer and support contacts at kynthai.app. It does not claim HIPAA compliance and states that AI output is informational, not diagnostic.
 
 **Does Kynthai replace a doctor?** No. It supports adherence and coordination; clinicians make decisions and emergency services handle emergencies.
 

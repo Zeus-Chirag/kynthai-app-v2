@@ -106,10 +106,10 @@ export function LandingFooter() {
           <div className="space-y-1 flex-1 min-w-0">
             <p suppressHydrationWarning>© {new Date().getFullYear()} Kynthai™. All rights reserved.</p>
             <p className="text-[10px] leading-relaxed">
-              Kynthai Health Technologies
+              Kynthai LLC
             </p>
             <p className="text-[10px] leading-relaxed">
-              Kynthai and the Kynthai logo are trademarks of Kynthai Health Technologies (pending). All
+              Kynthai and the Kynthai logo are trademarks of Kynthai LLC (pending). All
               other trademarks, service marks, and trade names are the property of their respective
               owners.
             </p>

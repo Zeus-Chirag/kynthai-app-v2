@@ -132,7 +132,7 @@ export default function RefundCancellationPage() {
           </div>
 
           <footer className="mt-12 border-t border-border/60 pt-6 text-xs text-muted-foreground">
-            Last updated: July 13, 2026. Kynthai Health Technologies
+            Last updated: July 13, 2026. Kynthai LLC
           </footer>
         </div>
       </div>

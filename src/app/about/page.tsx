@@ -4,13 +4,14 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'About Kynthai — family health app and company',
   description:
-    'Kynthai is a family health app by Kynthai Health Technologies: shared medication reminders, AI health checks, doctor consults and lab bookings for up to four family members.',
+    'Kynthai is a family health app by Kynthai LLC: shared medication reminders, AI health checks, doctor consults and lab bookings for up to four family members.',
   alternates: { canonical: 'https://kynthai.app/about' },
 }
 
 const FACTS = [
   ['Product', 'Kynthai — family health management app (web and Android)'],
-  ['Operated by', 'Kynthai Health Technologies'],
+  ['Operated by', 'Kynthai LLC, a Missouri limited liability company'],
+  ['Location', 'Harrisonville, Missouri, United States'],
   ['Built for', 'Households where one person coordinates care for 2–4 members'],
   ['Core features', 'Medication reminders, interaction checks, AI Health Assistant, doctor video consults, lab bookings, family dashboard'],
   ['Plans', 'Free · Plus $19.99/mo or $119/yr · Family Pro $39.99/mo or $249/yr'],
@@ -27,7 +28,8 @@ export default function AboutPage() {
       <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">About Kynthai</h1>
 
       <p className="mt-4 text-lg leading-relaxed text-slate-600">
-        Kynthai is a family health app operated by Kynthai Health Technologies. It exists because
+        Kynthai is a family health app operated by Kynthai LLC, a Missouri limited liability
+        company based in Harrisonville, Missouri. It exists because
         health admin in most households lands on one person: the adult child who tracks a parent&apos;s
         blood-pressure pills, the parent managing a child&apos;s antibiotics alongside their own thyroid
         medication, the spouse who remembers which lab test is still pending.

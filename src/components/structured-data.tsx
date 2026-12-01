@@ -121,7 +121,13 @@ const ORG_SCHEMA = {
   url: BASE_URL,
   logo: `${BASE_URL}/icon-512.png`,
   ...KYNTHAI_CONTACT,
-  legalName: 'Kynthai Health Technologies',
+  legalName: 'Kynthai LLC',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Harrisonville',
+    addressRegion: 'MO',
+    addressCountry: 'US',
+  },
   founder: { '@type': 'Person', name: 'Chirag Koshti' },
   brand: { '@type': 'Brand', name: 'Kynthai' },
   contactPoint: [

@@ -3,7 +3,7 @@
 Kynthai is a family-first AI health app designed for households worldwide. It combines medication adherence, drug-safety intelligence, doctor consults, and lab bookings — purpose-built for families where one person often manages health for 2–4 family members.
 
 ## What is Kynthai?
-Kynthai is a health-management platform operated by Kynthai Health Technologies. It brings together medicine reminders, AI health tools, video consultations with verified licensed doctors, lab test bookings, and family health management — all in one trusted app designed for families. Kynthai is not a HIPAA-covered entity and does not claim HIPAA compliance.
+Kynthai is a health-management platform operated by Kynthai LLC. It brings together medicine reminders, AI health tools, video consultations with verified licensed doctors, lab test bookings, and family health management — all in one trusted app designed for families. Kynthai is not a HIPAA-covered entity and does not claim HIPAA compliance.
 
 ## Key Features
 - Smart medicine reminders with snooze, streaks, and caretaker alerts
