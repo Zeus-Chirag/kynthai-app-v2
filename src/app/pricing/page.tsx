@@ -1,10 +1,12 @@
 import { Metadata } from 'next'
 import { PricingPage } from '@/components/kynthai/pricing-page'
 import { ErrorBoundary } from '@/components/kynthai/error-boundary'
+import { StructuredData } from '@/components/structured-data'
 
 export const metadata: Metadata = {
   title: 'Pricing',
   description: 'Kynthai pricing plans — Free, Individual, and Family health management plans for families managing care together. Secure card and ACH billing.',
+  alternates: { canonical: 'https://kynthai.app/pricing' },
   openGraph: {
     title: 'Kynthai Pricing — AI Health Plans for Connected Family Care',
     description: 'Free, Individual ($19.99/mo), Family ($39.99/mo) with secure card and ACH billing. AI health plans for families managing care together.',
@@ -21,8 +23,11 @@ export const metadata: Metadata = {
 
 export default function PricingRoutePage() {
   return (
-    <ErrorBoundary>
-      <PricingPage />
-    </ErrorBoundary>
+    <>
+      <StructuredData includeSiteIdentity={false} pathname="/pricing" />
+      <ErrorBoundary>
+        <PricingPage />
+      </ErrorBoundary>
+    </>
   )
 }

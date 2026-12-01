@@ -12,4 +12,89 @@ Disallow: /lab/
 Disallow: /caretaker/
 Disallow: /admin/
 
+# AI crawlers — allow public marketing/content pages for GEO
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
 Sitemap: https://kynthai.app/sitemap.xml

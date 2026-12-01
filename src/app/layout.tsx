@@ -117,6 +117,8 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning data-deploy-version={process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 7) || 'local'}>
       <head>
         <StructuredData />
+        {/* GEO: machine-readable site summary for generative engines */}
+        <link rel="llms-txt" href="/llms.txt" />
         {/* Instant first paint — prevents black/white flash on PWA cold start */}
         {/* The `prefers-color-scheme` fallbacks matter: next-themes strips the
             theme class and re-applies it a few frames later while it resolves

@@ -1,15 +1,34 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { StructuredData } from '@/components/structured-data'
 
 export const metadata: Metadata = {
   title: 'Contact',
   description: 'Contact Kynthai support and privacy team.',
   alternates: { canonical: 'https://kynthai.app/contact' },
+  openGraph: {
+    title: 'Contact Kynthai',
+    description: 'Contact Kynthai support and privacy team.',
+    url: 'https://kynthai.app/contact',
+    siteName: 'Kynthai',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Contact Kynthai' }],
+    type: 'website',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Contact Kynthai',
+    description: 'Contact Kynthai support and privacy team.',
+    images: ['/og-image.png'],
+  },
+  robots: { index: true, follow: true },
 }
 
 export default function ContactPage() {
   return (
-    <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
+    <>
+      <StructuredData includeSiteIdentity={false} pathname="/contact" pageType="ContactPage" />
+      <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
       <p className="text-sm font-medium text-emerald-600">
         <Link href="/">Kynthai</Link> · Contact
       </p>
@@ -43,5 +62,6 @@ export default function ContactPage() {
         </Link>
       </div>
     </main>
+    </>
   )
 }

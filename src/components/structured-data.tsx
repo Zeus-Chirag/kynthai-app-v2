@@ -114,6 +114,16 @@ const ORG_SCHEMA = {
     availableLanguage: ['English'],
   },
   foundingDate: '2025',
+  slogan: "Your family's health, connected.",
+  areaServed: 'Worldwide',
+  serviceType: [
+    'Medication reminders',
+    'Medication adherence tracking',
+    'Doctor consultations',
+    'Lab test booking',
+    'Family health management',
+    'AI health information',
+  ],
   ...(SOCIAL_PROFILES.length ? { sameAs: [...SOCIAL_PROFILES] } : {}),
   knowsAbout: [
     'Medication Adherence',
@@ -155,19 +165,53 @@ function breadcrumbSchema(pathname: string) {
   }
 }
 
-function webPageSchema(pathname: string) {
+const WEBPAGE_TITLES: Record<string, string> = {
+  '/': "Kynthai — Your family's health, connected.",
+  '/about': 'About Kynthai',
+  '/features': 'Kynthai features',
+  '/pricing': 'Kynthai pricing',
+  '/download': 'Download Kynthai for Android',
+  '/faq': 'Frequently asked questions — Kynthai',
+  '/contact': 'Contact Kynthai',
+  '/medical-disclaimer': 'Medical disclaimer — Kynthai',
+}
+
+const WEBPAGE_DESCRIPTIONS: Record<string, string> = {
+  '/': 'Smart reminders, doctor consultations, and lab tests—all in one place.',
+  '/about':
+    'Kynthai is a health companion for patients, families, doctors, and labs — medication reminders, care coordination, and clear clinical alerts.',
+  '/features':
+    'Medication reminders, family care, doctor consults, lab bookings, and clinical notifications in one health app.',
+  '/pricing':
+    'Kynthai pricing plans — Free, Individual, and Family health management plans for families managing care together.',
+  '/download':
+    'Current production Android APK — reliable medication reminders and notifications when the app is closed.',
+  '/faq': 'Common questions about Kynthai medication reminders, notifications, the Android app, and accounts.',
+  '/contact': 'Contact Kynthai support and privacy team.',
+  '/medical-disclaimer': 'Kynthai provides health information, not medical advice.',
+}
+
+function webPageSchema(
+  pathname: string,
+  options?: { title?: string; description?: string; type?: string },
+) {
   const normalizedPath = normalizePathname(pathname)
   const url = `${BASE_URL}${normalizedPath}`
   const isFaq = normalizedPath === '/faq'
+  const type = options?.type || 'WebPage'
 
   return {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
+    '@type': type,
     '@id': `${url || BASE_URL}#webpage`,
-    name: isFaq ? 'Frequently asked questions — Kynthai' : "Kynthai — Your family's health, connected.",
-    description: isFaq
-      ? 'Common questions about Kynthai medication reminders, notifications, the Android app, and accounts.'
-      : 'Smart reminders, doctor consultations, and lab tests—all in one place.',
+    name:
+      options?.title ||
+      WEBPAGE_TITLES[normalizedPath || '/'] ||
+      "Kynthai — Your family's health, connected.",
+    description:
+      options?.description ||
+      WEBPAGE_DESCRIPTIONS[normalizedPath || '/'] ||
+      'Smart reminders, doctor consultations, and lab tests—all in one place.',
     url: url || BASE_URL,
     inLanguage: 'en',
     isAccessibleForFree: true,
@@ -205,6 +249,12 @@ interface StructuredDataProps {
   includeSiteIdentity?: boolean
   /** Adds route-specific WebPage and breadcrumb schema. */
   pathname?: string
+  /** Override the WebPage name. */
+  title?: string
+  /** Override the WebPage description. */
+  description?: string
+  /** Override the WebPage @type (e.g. AboutPage, ContactPage). */
+  pageType?: string
   /** Include only FAQs that are actually rendered on this route. */
   faqEntries?: readonly FaqEntry[]
 }
@@ -212,6 +262,9 @@ interface StructuredDataProps {
 export function StructuredData({
   includeSiteIdentity = true,
   pathname,
+  title,
+  description,
+  pageType,
   faqEntries,
 }: StructuredDataProps) {
   const schemas: Record<string, unknown>[] = includeSiteIdentity
@@ -219,7 +272,10 @@ export function StructuredData({
     : []
 
   if (pathname) {
-    schemas.push(webPageSchema(pathname), breadcrumbSchema(pathname))
+    schemas.push(
+      webPageSchema(pathname, { title, description, type: pageType }),
+      breadcrumbSchema(pathname),
+    )
   }
 
   if (pathname && faqEntries?.length) {
@@ -245,12 +301,13 @@ export function StructuredData({
 export function usePageStructuredData(
   pathname: string,
   faqEntries: readonly FaqEntry[] = [],
+  options?: { title?: string; description?: string; type?: string },
 ) {
   return {
     webApp: WEBAPP_SCHEMA,
     org: ORG_SCHEMA,
     breadcrumb: breadcrumbSchema(pathname),
-    webpage: webPageSchema(pathname),
+    webpage: webPageSchema(pathname, options),
     faq: faqEntries.length ? faqSchema(pathname, faqEntries) : null,
   }
 }
