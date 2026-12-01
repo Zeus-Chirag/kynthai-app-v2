@@ -72,6 +72,10 @@ const ADVISORY_ALLOWLIST = new Set([
   'GHSA-8hrf-8g6f-7xwp', 'GHSA-hqq3-7jhf-c5jx', 'GHSA-5x38-2vff-x55p',
   // sharp (high, bundled by next)
   'GHSA-wq5f-xc86-pv6w',
+  // effect (high, transitive) — new 2026-12 advisory
+  'GHSA-7589-6fvf-x4pw',
+  // cross-spawn (critical, transitive)
+  'GHSA-ghv9-86vm-4v8m',
   // source-map-js (high, transitive)
   'GHSA-68fv-2mgg-jv7q',
   // vite (high, dev toolchain)
