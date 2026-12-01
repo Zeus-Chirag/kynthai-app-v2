@@ -124,6 +124,8 @@ const ORG_SCHEMA = {
   logo: `${BASE_URL}/icon-512.png`,
   ...KYNTHAI_CONTACT,
   legalName: 'Kynthai LLC',
+  disambiguatingDescription:
+    'Kynthai LLC is a family health software company in Harrisonville, Missouri. The word kynthai is also a Pnar and Khasi term from Meghalaya, India, and is unrelated to this company.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '117 S Lexington St, Suite 100',

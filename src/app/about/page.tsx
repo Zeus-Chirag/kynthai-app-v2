@@ -41,6 +41,15 @@ export default function AboutPage() {
         place as the doctor&apos;s note.
       </p>
 
+      <h2 className="mt-10 text-xl font-semibold text-slate-900">Kynthai the company, and kynthai the word</h2>
+      <p className="mt-3 leading-relaxed text-slate-600">
+        Two different things share this spelling. <strong>Kynthai LLC</strong> is the Missouri company
+        behind the app at kynthai.app, founded by Chirag Koshti. Separately, <em>kynthai</em> is a word
+        in the Pnar and Khasi languages of Meghalaya, India, and appears in the names of local
+        organisations and in descriptions of the monoliths at Nartiang. The company has no connection to
+        those uses, and search results for the word are not about the app.
+      </p>
+
       <h2 className="mt-10 text-xl font-semibold text-slate-900">What Kynthai includes</h2>
       <ul className="mt-4 list-disc space-y-2 pl-5 text-slate-700">
         <li>Medication reminders with natural-language scheduling, snooze, adherence streaks and caretaker alerts</li>
