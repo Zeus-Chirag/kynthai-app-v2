@@ -11,10 +11,6 @@ import type { FaqEntry } from '@/components/kynthai/faq-data'
 
 const BASE_URL = 'https://kynthai.app'
 
-const KYNTHAI_CONTACT = {
-  email: 'privacy@kynthai.app',
-} as const
-
 // Only list profiles that actually exist. Empty until official social profiles
 // are live; never invent or infer social URLs.
 const SOCIAL_PROFILES = [] as const
@@ -102,17 +98,39 @@ const ORG_SCHEMA = {
   '@type': 'Organization',
   '@id': `${BASE_URL}/#organization`,
   name: 'Kynthai',
+  legalName: 'Kynthai LLC',
   description:
     'Kynthai connects patients, families, doctors, and labs in one privacy-first care experience across supported markets.',
   url: BASE_URL,
   logo: `${BASE_URL}/icon-512.png`,
-  ...KYNTHAI_CONTACT,
-  contactPoint: {
-    '@type': 'ContactPoint',
-    contactType: 'customer support',
-    email: 'privacy@kynthai.app',
-    availableLanguage: ['English'],
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Harrisonville',
+    addressRegion: 'MO',
+    addressCountry: 'US',
   },
+  founder: {
+    '@type': 'Person',
+    name: 'Chirag Koshti',
+  },
+  brand: {
+    '@type': 'Brand',
+    name: 'Kynthai',
+  },
+  contactPoint: [
+    {
+      '@type': 'ContactPoint',
+      contactType: 'customer support',
+      email: 'support@kynthai.app',
+      availableLanguage: ['English'],
+    },
+    {
+      '@type': 'ContactPoint',
+      contactType: 'privacy',
+      email: 'privacy@kynthai.app',
+      availableLanguage: ['English'],
+    },
+  ],
   foundingDate: '2025',
   slogan: "Your family's health, connected.",
   areaServed: 'Worldwide',
@@ -124,7 +142,7 @@ const ORG_SCHEMA = {
     'Family health management',
     'AI health information',
   ],
-  ...(SOCIAL_PROFILES.length ? { sameAs: [...SOCIAL_PROFILES] } : {}),
+  sameAs: ['https://www.linkedin.com/company/kynthai/'],
   knowsAbout: [
     'Medication Adherence',
     'Family Health Management',

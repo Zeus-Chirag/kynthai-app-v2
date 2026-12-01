@@ -12,125 +12,54 @@ Disallow: /lab/
 Disallow: /caretaker/
 Disallow: /admin/
 
-# AI crawlers — allow public marketing/content pages for GEO
+# AI / generative search crawlers — explicitly allowed (GEO)
 User-agent: GPTBot
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
 
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
 
-User-agent: ClaudeBot
+User-agent: OAI-SearchBot
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
-
-User-agent: Claude-Web
-Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
-
-User-agent: Google-Extended
-Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
-
-User-agent: CCBot
-Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
 
 User-agent: Perplexity-User
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
 
-User-agent: Amazonbot
+User-agent: CCBot
 Allow: /
-Disallow: /api/
-Disallow: /_next/
-Disallow: /private/
-Disallow: /dashboard/
-Disallow: /patient/
-Disallow: /doctor/
-Disallow: /lab/
-Disallow: /caretaker/
-Disallow: /admin/
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
 
 Sitemap: https://kynthai.app/sitemap.xml
+
+# LLM / AI context files (GEO)
+# https://kynthai.app/llms.txt
+# https://kynthai.app/llms-full.txt
