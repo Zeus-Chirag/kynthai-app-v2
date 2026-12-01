@@ -29,6 +29,14 @@ const WEBSITE_SCHEMA = {
   url: BASE_URL,
   inLanguage: 'en',
   publisher: { '@id': `${BASE_URL}/#organization` },
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: `${BASE_URL}/search?q={search_term_string}`,
+    },
+    'query-input': 'required name=search_term_string',
+  },
 } as const
 
 const WEBAPP_SCHEMA = {
@@ -188,14 +196,14 @@ function breadcrumbSchema(pathname: string) {
   }
 }
 
-function webPageSchema(pathname: string) {
+function webPageSchema(pathname: string, medical = false) {
   const normalizedPath = normalizePathname(pathname)
   const url = `${BASE_URL}${normalizedPath}`
   const isFaq = normalizedPath === '/faq'
 
   return {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
+    '@type': medical ? 'MedicalWebPage' : 'WebPage',
     '@id': `${url || BASE_URL}#webpage`,
     name: isFaq ? 'Frequently asked questions — Kynthai' : "Kynthai — Your family's health, connected.",
     description: isFaq
@@ -209,6 +217,7 @@ function webPageSchema(pathname: string) {
     isPartOf: { '@id': `${BASE_URL}/#website` },
     datePublished: '2025-01-01',
     dateModified: LAST_CONTENT_UPDATE,
+    ...(medical ? { lastReviewed: LAST_CONTENT_UPDATE } : {}),
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', '[data-speakable]'],
@@ -240,6 +249,8 @@ interface StructuredDataProps {
   includeSiteIdentity?: boolean
   /** Adds route-specific WebPage and breadcrumb schema. */
   pathname?: string
+  /** Mark the page as a MedicalWebPage (health content). */
+  medical?: boolean
   /** Include only FAQs that are actually rendered on this route. */
   faqEntries?: readonly FaqEntry[]
 }
@@ -247,6 +258,7 @@ interface StructuredDataProps {
 export function StructuredData({
   includeSiteIdentity = true,
   pathname,
+  medical,
   faqEntries,
 }: StructuredDataProps) {
   const schemas: Record<string, unknown>[] = includeSiteIdentity
@@ -254,7 +266,7 @@ export function StructuredData({
     : []
 
   if (pathname) {
-    schemas.push(webPageSchema(pathname), breadcrumbSchema(pathname))
+    schemas.push(webPageSchema(pathname, medical), breadcrumbSchema(pathname))
   }
 
   if (pathname && faqEntries?.length) {
