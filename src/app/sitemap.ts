@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/about`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn`, lastModified: now, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${base}/learn/medication-reminders`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${base}/learn/best-medication-reminder-app-for-elderly-parents`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn/family-health-management`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/learn/drug-interactions`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/glossary`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },

@@ -29,7 +29,7 @@ export function LandingPricing({ onGetStarted }: { onGetStarted: () => void }) {
       name: 'Free',
       price: formatPrice(0, currency),
       cadence: 'plan',
-      features: ['1 member profile', '3 medications', '3 AI chats / day', 'All smart reminders'],
+      features: ['1 member profile', 'Up to 10 medications', '3 AI chats / day', 'All smart reminders'],
       cta: 'Start Free',
       onClick: onGetStarted,
       icon: Gift,

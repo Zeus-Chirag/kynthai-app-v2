@@ -11,6 +11,12 @@ export const metadata: Metadata = {
 
 const ARTICLES = [
   {
+    href: '/learn/best-medication-reminder-app-for-elderly-parents',
+    title: 'Best medication reminder app for elderly parents (2026)',
+    summary:
+      'Who does the remembering: a six-point checklist, an honest Kynthai vs Medisafe comparison, and a twenty-minute setup.',
+  },
+  {
     href: '/learn/medication-reminders',
     title: 'How medication reminders actually improve adherence',
     summary:

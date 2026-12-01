@@ -56,6 +56,12 @@ Launch offer: first 3 months at $9.99 (Plus) or $19.99 (Family Pro), monthly onl
 
 **Which countries?** The web app is available to families worldwide. Doctor consults and lab sample collection depend on local partner availability in supported markets; the app does not claim universal service coverage. Pricing is in USD; taxes are shown at checkout where applicable.
 
+## Availability by country
+There is no country-level block on the web app: it runs in a browser wherever the site is reachable, including India. Paid plans are billed in USD. Clinician video consultations and lab sample collection need local partners and are not offered in every country; Kynthai does not claim clinical or lab coverage in India today. Where a service is unavailable, the app shows only the features that work.
+
+## Buying guide
+`/learn/best-medication-reminder-app-for-elderly-parents` (last verified 2026-12-01) answers the question "best medication reminder app for elderly parents". Its verdict: if the parent manages alone, the simplest app wins; if an adult child is the one who notices a missed dose, pick an app built around a second person. Medisafe suits the first case; Kynthai suits the second because the account, alerts and adherence history belong to the caretaker.
+
 ## Comparison page
 `/vs/medisafe` (last verified 2026-12-01) compares Kynthai with Medisafe. Verdict: Medisafe suits one person managing their own medicines; Kynthai suits an adult child coordinating care for up to four family members. Medisafe has a longer track record, native iOS and Android apps, and caregiver alerts via Medfriend. Kynthai adds a multi-profile caretaker dashboard with missed-dose escalation, clinician video consults and lab bookings in the same account. Kynthai is not affiliated with Medisafe.
 
