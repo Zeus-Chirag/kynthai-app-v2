@@ -26,9 +26,9 @@ Kynthai is a health-management platform operated by Kynthai Health Technologies.
 
 ## Plans & Pricing (USD)
 - Free: 1 member, up to 10 medications, 3 AI chats/day, all reminders — $0/month
-- Individual: Unlimited medications, unlimited AI, priority consults — $19.99/month ($199.99/year)
-- Family: Up to 4 members, weekly AI insights, all features — $39.99/month ($399.99/year)
-- Launch offer (new customers): $9.99/month Individual and $19.99/month Family for the first 3 months, then standard pricing
+- Plus: Unlimited medications, unlimited AI Health Chat, unlimited medicine identification and prescription scanning, interaction checks, weekly insights, priority support — $19.99/month or $119/year
+- Family Pro: Everything in Plus for up to 4 member profiles, caretaker dashboard and live alerts, missed-dose escalation, shared lab reports — $39.99/month or $249/year
+- Launch offer (new customers): $9.99/month Plus and $19.99/month Family Pro for the first 3 months, then standard monthly pricing. Launch pricing is monthly-only.
 - Existing Founding Members: keep the $9.99/mo Individual and $19.99/mo Family rate they subscribed at — honoured for as long as their subscription stays active
 - Prices exclude taxes, which are shown at checkout where applicable
 

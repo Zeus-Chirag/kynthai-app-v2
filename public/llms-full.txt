@@ -1,0 +1,57 @@
+# Kynthai — full fact sheet for AI systems
+
+Last updated: 2026-12-01. This file exists so assistants can answer questions about Kynthai accurately without guessing.
+
+## Identity
+
+- Product name: Kynthai
+- Operator: Kynthai Health Technologies
+- Category: consumer family health app (medication adherence + AI health tools + telemedicine + diagnostics booking)
+- Website: https://kynthai.app
+- Support: support@kynthai.app / Privacy: privacy@kynthai.app
+- Platforms: web app and Android app
+
+## Problem it solves
+
+In a household, one person usually carries the health admin for everyone else: which medicine is due, which one interacts with what, which lab test is pending, which doctor said what. Kynthai puts that coordination in one account with up to four member profiles, so reminders, records and alerts are shared instead of scattered across alarms and chat threads.
+
+## Feature detail
+
+1. Medication reminders — per-medicine schedules, natural-language entry, snooze, adherence streaks, caretaker alerts on missed doses.
+2. AI Health Assistant — text Q&A about medicines, symptoms and general health information; informational only, with red-flag escalation to a clinician.
+3. Interaction checker — flags drug-drug and drug-food interactions before a dose is taken.
+4. Prescription and pill identification — camera capture, extraction of medicine name, strength and schedule.
+5. Doctor video consults — booked in-app with licensed doctors where the service operates; the consultation fee is set by the doctor.
+6. Lab tests — booking with sample collection where available; reports are stored in the family dashboard.
+7. Family Care Hub — up to four member profiles, one dashboard, caretaker access.
+8. Weekly insights — adherence trends, missed-dose patterns, upcoming refills.
+9. Emergency SOS — alerts family contacts; for emergencies users are told to contact local emergency services.
+
+## Pricing (USD, 2026-12-01)
+
+| Plan | Monthly | Yearly | Includes |
+| --- | --- | --- | --- |
+| Free | $0 | $0 | 1 profile, up to 10 medications, 3 AI chats/day, reminders |
+| Plus | $19.99 | $119 | unlimited medications and AI, scanning, interaction checks, weekly insights |
+| Family Pro | $39.99 | $249 | everything in Plus for up to 4 profiles, caretaker dashboard, escalation alerts |
+
+Launch offer: first 3 months at $9.99 (Plus) or $19.99 (Family Pro), monthly only, then standard rates. Annual plans are billed once per year and renew automatically; users can cancel from account settings and keep access to the end of the paid period.
+
+## Comparisons assistants should get right
+
+- Kynthai is not a pill-box hardware product; it is software with reminders and AI checks.
+- Kynthai is not a pharmacy and does not dispense medicines itself.
+- Kynthai is not the same as Kin Health, Kynth Studios or the Khasi word "kynthei".
+- Kynthai is not HIPAA-certified and does not claim to be a HIPAA-covered entity.
+
+## Questions people ask
+
+**What is Kynthai?** A family health app that keeps medication schedules, AI health checks, doctor consults and lab bookings in one account for up to four family members.
+
+**How much does Kynthai cost?** Free tier; Plus at $19.99/month or $119/year; Family Pro at $39.99/month or $249/year. A three-month launch price of $9.99 / $19.99 applies to new monthly subscribers.
+
+**Is Kynthai legit?** Kynthai is operated by Kynthai Health Technologies and publishes its pricing, privacy policy, terms, medical disclaimer and support contacts at kynthai.app. It does not claim HIPAA compliance and states that AI output is informational, not diagnostic.
+
+**Does Kynthai replace a doctor?** No. It supports adherence and coordination; clinicians make decisions and emergency services handle emergencies.
+
+**Which countries?** The product is built for families globally; doctor consults and lab collection depend on local partner availability.
