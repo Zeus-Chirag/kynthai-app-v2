@@ -28,8 +28,8 @@ export const PRICING: Record<
   }
 > = {
   USD: {
-    plus: { monthly: 10.99, yearly: 119.00 },
-    family_pro: { monthly: 21.99, yearly: 249.00 },
+    plus: { monthly: 19.99, yearly: 119.00 },
+    family_pro: { monthly: 39.99, yearly: 249.00 },
   },
   EUR: {
     plus: { monthly: 10.99, yearly: 119.00 },
