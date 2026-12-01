@@ -79,7 +79,7 @@ Kynthai is a privacy-first family health app (medication reminders, AI health to
 ## Website
 https://kynthai.app
 
-Key pages: /about (company facts), /pricing (plans), /features, /faq, /learn/best-medication-reminder-app-for-elderly-parents (buying guide), /learn/medication-reminders, /vs/medisafe (dated comparison), /llms-full.txt (this detail in one file).
+Key pages: /what-is-kynthai (definition page), /about (company facts), /pricing (plans), /features, /faq, /learn/best-medication-reminder-app-for-elderly-parents (buying guide), /learn/medication-reminders, /vs/medisafe (dated comparison), /llms-full.txt (this detail in one file).
 
 ## Support
 Email: support@kynthai.app | Privacy requests: privacy@kynthai.app

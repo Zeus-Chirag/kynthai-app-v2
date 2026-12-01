@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/learn/drug-interactions`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/glossary`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/vs/medisafe`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/what-is-kynthai`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/features`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${base}/faq`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/llms-full.txt`, lastModified: now, changeFrequency: 'weekly', priority: 0.5 },
