@@ -41,6 +41,35 @@ export default function MedicationRemindersArticle() {
         cases: a dose taken late, a refill running out, a medication paused by a doctor.
       </p>
 
+      <h2 className="mt-8 text-xl font-semibold text-slate-900">What the data says</h2>
+      <ul className="mt-3 list-disc space-y-2 pl-5 text-slate-700">
+        <li>
+          49.9% of people in the United States used at least one prescription drug in the past 30
+          days, and 24.7% used three or more (CDC/National Center for Health Statistics, NHANES
+          2017&ndash;March 2020; page last reviewed 10 January 2025).
+        </li>
+        <li>
+          71.9% of physician office visits involved drug therapy, with 1.0 billion drugs provided or
+          prescribed at those visits (CDC/National Center for Health Statistics, NAMCS 2019 national
+          summary tables).
+        </li>
+      </ul>
+      <p className="mt-3 leading-relaxed text-slate-600">
+        The practical consequence: most adults are holding more than one schedule, and about a
+        quarter are holding three or more. A reminder only one person can see cannot catch a missed
+        dose for anyone else. Source:
+        {" "}
+        <a
+          className="text-emerald-700 underline"
+          href="https://www.cdc.gov/nchs/fastats/drug-use-therapeutic.htm"
+          rel="nofollow noopener"
+          target="_blank"
+        >
+          CDC FastStats, Therapeutic Drug Use
+        </a>
+        {" "}
+        (checked 2026-12-01).
+      </p>
       <h2 className="mt-8 text-xl font-semibold text-slate-900">How Kynthai approaches it</h2>
       <p className="mt-3 leading-relaxed text-slate-600">
         Kynthai keeps one schedule per medication per family member, with natural-language entry,

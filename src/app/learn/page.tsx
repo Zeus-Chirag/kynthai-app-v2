@@ -23,6 +23,12 @@ const ARTICLES = [
       'How one caretaker keeps medications, appointments and lab results aligned across a household.',
   },
   {
+    href: '/vs/medisafe',
+    title: 'Kynthai vs Medisafe: which app fits your family',
+    summary:
+      'A dated comparison. Medisafe suits one person managing their own medicines; Kynthai is built for a family coordinating care.',
+  },
+  {
     href: '/learn/drug-interactions',
     title: 'Drug and food interactions: what to check before a dose',
     summary:
