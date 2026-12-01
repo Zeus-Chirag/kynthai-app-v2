@@ -97,4 +97,40 @@ Disallow: /lab/
 Disallow: /caretaker/
 Disallow: /admin/
 
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /patient/
+Disallow: /doctor/
+Disallow: /lab/
+Disallow: /caretaker/
+Disallow: /admin/
+
 Sitemap: https://kynthai.app/sitemap.xml
