@@ -11,6 +11,12 @@ export const metadata: Metadata = {
 
 const ARTICLES = [
   {
+    href: '/learn/best-medication-reminder-app',
+    title: 'Best medication reminder app (2026): 4 apps compared',
+    summary:
+      'The head-to-head answer: which app wins for one adult, for a parent, and for a household of four — with what to check before you install.',
+  },
+  {
     href: '/learn/best-medication-reminder-app-for-elderly-parents',
     title: 'Best medication reminder app for elderly parents (2026)',
     summary:
