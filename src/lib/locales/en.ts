@@ -261,7 +261,7 @@ export const en = {
     email: 'Email',
     subscription: 'SUBSCRIPTION',
     freePlan: 'Free plan',
-    freePlanDesc: '10 medications · 3 AI chats / day',
+    freePlanDesc: '10 medications · 5 AI chats / day',
     settings: 'SETTINGS',
     darkMode: 'Dark mode',
     notifications: 'Notifications',
