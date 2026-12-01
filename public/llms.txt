@@ -1,5 +1,7 @@
 # Kynthai — AI-Powered Family Health, Connected Worldwide
 
+Operated by Kynthai LLC (Harrisonville, Missouri, United States). LinkedIn: https://www.linkedin.com/company/kynthai/
+
 Kynthai is a family-first AI health app designed for households worldwide. It combines medication adherence, drug-safety intelligence, doctor consults, and lab bookings — purpose-built for families where one person often manages health for 2–4 family members.
 
 ## What is Kynthai?

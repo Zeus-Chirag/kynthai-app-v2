@@ -17,7 +17,7 @@ const KYNTHAI_CONTACT = {
 
 // Only list profiles that actually exist. Empty until official social profiles
 // are live; never invent or infer social URLs.
-const SOCIAL_PROFILES = [] as const
+const SOCIAL_PROFILES = ['https://www.linkedin.com/company/kynthai/'] as const
 
 const WEBSITE_SCHEMA = {
   '@context': 'https://schema.org',
