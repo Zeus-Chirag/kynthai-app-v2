@@ -32,12 +32,12 @@ export const PRICING: Record<
     family_pro: { monthly: 39.99, yearly: 249.00 },
   },
   EUR: {
-    plus: { monthly: 10.99, yearly: 119.00 },
-    family_pro: { monthly: 21.99, yearly: 249.00 },
+    plus: { monthly: 19.99, yearly: 119.00 },
+    family_pro: { monthly: 39.99, yearly: 249.00 },
   },
   GBP: {
-    plus: { monthly: 9.99, yearly: 99.00 },
-    family_pro: { monthly: 18.99, yearly: 199.00 },
+    plus: { monthly: 19.99, yearly: 119.00 },
+    family_pro: { monthly: 39.99, yearly: 249.00 },
   }
 }
 
@@ -65,8 +65,8 @@ export const LEGACY_PRICING: Record<
     family_pro: { monthly: 19.99, yearly: 199.99 },
   },
   GBP: {
-    plus: { monthly: 7.99, yearly: 79.99 },
-    family_pro: { monthly: 15.99, yearly: 159.99 },
+    plus: { monthly: 9.99, yearly: 99.99 },
+    family_pro: { monthly: 19.99, yearly: 199.99 },
   },
 }
 

@@ -13,7 +13,8 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 
 const DISMISS_KEY = 'kynthai.install-banner.dismissed'
-const APK_URL = '/downloads/kynthai-android.apk'
+const APK_URL = (process.env.NEXT_PUBLIC_APK_URL || '').trim()
+const HAS_APK = APK_URL.length > 0
 
 function isStandalone(): boolean {
   if (typeof window === 'undefined') return true
@@ -113,11 +114,13 @@ export function InstallAppBanner({ className }: { className?: string }) {
         </div>
         <div className="min-w-0 flex-1 space-y-1">
           <p className="text-sm font-semibold">
-            {android ? 'Download Kynthai for Android' : 'Install Kynthai on your phone'}
+            {android ? (HAS_APK ? 'Download Kynthai for Android' : 'Kynthai for Android') : 'Install Kynthai on your phone'}
           </p>
           <p className="text-xs text-muted-foreground leading-relaxed">
             {android
-              ? 'Official APK for reliable dose alerts, sound, and notifications when the app is closed.'
+              ? (HAS_APK
+                  ? 'Official APK for reliable dose alerts, sound, and notifications when the app is closed.'
+                  : 'The Android build is not published yet. Add Kynthai to your Home Screen to get dose alerts today.')
               : 'Best experience for dose alerts — install on your home screen and enable notifications.'}
           </p>
 
@@ -138,12 +141,14 @@ export function InstallAppBanner({ className }: { className?: string }) {
             </>
           ) : (
             <div className="flex flex-wrap gap-2 pt-1">
-              <Button size="sm" className="min-h-11 gap-1.5" asChild>
-                <a href={APK_URL} download="Kynthai.apk">
-                  <Download className="h-3.5 w-3.5" />
-                  Download APK
-                </a>
-              </Button>
+              {HAS_APK && (
+                <Button size="sm" className="min-h-11 gap-1.5" asChild>
+                  <a href={APK_URL} download="Kynthai.apk">
+                    <Download className="h-3.5 w-3.5" />
+                    Download APK
+                  </a>
+                </Button>
+              )}
               <Button size="sm" variant="secondary" className="min-h-11 gap-1.5" asChild>
                 <a href="/download">Install guide</a>
               </Button>
@@ -157,7 +162,7 @@ export function InstallAppBanner({ className }: { className?: string }) {
               </Button>
             </div>
           )}
-          {android && (
+          {android && HAS_APK && (
             <p className="text-[11px] text-muted-foreground pt-1 leading-relaxed">
               After download: open the file → Install → Allow notifications. If blocked, enable
               “Install unknown apps” for your browser.
