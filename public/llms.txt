@@ -26,25 +26,22 @@ Kynthai is a health-management platform operated by Kynthai LLC. It brings toget
 - Licensed doctors seeking patient-management and e-consultation tools, where available
 - Diagnostic labs offering home-sample booking, where available
 
-## Plans & Pricing (USD)
+## Plans & Pricing
+Prices are shown in the selected currency. In USD:
 - Free: 1 member profile, up to 10 medications, 5 AI chats per day, and smart reminders — $0
-- Plus: $19.99/month or $119/year; launch offer $9.99/month for the first 3 months for eligible new customers
-- Family Pro: $39.99/month or $249/year; launch offer $19.99/month for the first 3 months for eligible new customers
-- Launch pricing is monthly-only; standard annual plans are separate. Taxes or local charges are shown at checkout where applicable.
+- Plus standard price: $10.99/month or $119/year
+- Family Pro standard price: $21.99/month or $249/year
+- Eligible new customers may receive an introductory monthly offer for the first 3 months: $9.99/month for Plus or $19.99/month for Family Pro
+- Introductory pricing is monthly-only. Standard annual plans are separate. Taxes or local charges may apply at checkout.
+- Existing founding members may retain grandfathered prices while their subscription remains active; those legacy prices differ from current standard plans.
+
+Other supported currencies can have different prices; the app displays the selected currency and applicable taxes or local charges at checkout.
 
 ## Competitive Differentiation
 Kynthai is designed for multi-member households. Family profiles and caretaker alerts bring medication schedules, records, and care coordination for up to four people into one app.
 
 ## AI Safety & Compliance
 Kynthai's AI features provide informational output, not medical advice, diagnosis, or treatment. Consult a licensed medical professional before making medical decisions. Kynthai is not a HIPAA-covered entity or business associate. The company states that data is encrypted in transit (TLS 1.3) and uploaded documents and prescription images are encrypted at rest with AES-256-GCM. Users can export or delete their data. In a medical emergency, contact local emergency services immediately.
-
-## Technology
-- Next.js, React, TypeScript, Tailwind CSS
-- Payments: Stripe
-- Notifications: Twilio
-- Database: Prisma ORM
-- Caching: Upstash Redis
-- Error tracking: Sentry
 
 ## Frequently Asked Questions
 Q: Is Kynthai free to use?
@@ -57,7 +54,7 @@ Q: Which regions are supported?
 A: The app is designed for families worldwide. Doctor consultations and lab services depend on local partners and availability.
 
 Q: What does Kynthai cost?
-A: Plus is $19.99/month or $119/year. Family Pro is $39.99/month or $249/year. Eligible new customers may receive monthly launch pricing for the first 3 months: $9.99 for Plus or $19.99 for Family Pro. Taxes or local charges may apply.
+A: USD standard prices are $10.99/month or $119/year for Plus, and $21.99/month or $249/year for Family Pro. Eligible new customers may receive introductory monthly pricing for the first 3 months: $9.99 for Plus or $19.99 for Family Pro. Existing founding-member rates may differ. Taxes or local charges may apply.
 
 Q: Is my health data safe?
 A: Kynthai describes its data as encrypted in transit and uploaded documents and prescription images as encrypted at rest. See the privacy policy for details.
