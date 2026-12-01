@@ -46,7 +46,7 @@ export function EarlyAdopterCard({ onSelect }: EarlyAdopterCardProps) {
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-2">
               <Zap className="h-4 w-4 text-emerald-500" />
-              <span className="font-semibold">Individual Plan (Patient)</span>
+              <span className="font-semibold">Plus (one person)</span>
             </div>
             <Badge className="text-[10px] bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300">
               Launch offer
@@ -63,7 +63,7 @@ export function EarlyAdopterCard({ onSelect }: EarlyAdopterCardProps) {
             <span className="text-xs">Renews automatically at $19.99/month. Taxes may apply.</span>
           </div>
           <Button onClick={() => handleSelect('individual')} className="min-h-11 w-full" variant="outline">
-            Choose Individual
+            Choose Plus
           </Button>
         </div>
 
@@ -71,7 +71,7 @@ export function EarlyAdopterCard({ onSelect }: EarlyAdopterCardProps) {
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-2">
               <Users className="h-4 w-4 text-emerald-500" />
-              <span className="font-semibold">Family Plan</span>
+              <span className="font-semibold">Family Pro (up to 4)</span>
             </div>
             <Badge className="text-[10px] bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300">
               Launch offer
@@ -86,7 +86,7 @@ export function EarlyAdopterCard({ onSelect }: EarlyAdopterCardProps) {
             <span className="text-xs">Renews automatically at $39.99/month. Taxes may apply.</span>
           </div>
           <Button onClick={() => handleSelect('family')} className="min-h-11 w-full" variant="outline">
-            Choose Family
+            Choose Family Pro
           </Button>
         </div>
 
