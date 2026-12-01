@@ -122,6 +122,14 @@ export default function Page() {
         </table>
       </div>
 
+      <h2 className="mt-10 text-xl font-semibold text-slate-900">Pill reminder, medicine reminder, medication reminder</h2>
+      <p className="mt-3 text-sm leading-relaxed text-slate-700">
+        People search for the same product under three names: medication reminder app, medicine reminder
+        app and pill reminder app. They mean one thing — software that tells you when to take a dose and
+        records whether you did. The ranking above applies to all three terms; nothing about the app
+        changes with the wording.
+      </p>
+
       <h2 className="mt-10 text-xl font-semibold text-slate-900">How we picked</h2>
       <p className="mt-3 text-sm leading-relaxed text-slate-600">
         Five things decide whether a reminder app survives real life, and we weighted them in this order:
