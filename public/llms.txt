@@ -1,74 +1,69 @@
 # Kynthai — AI-Powered Family Health, Connected Worldwide
 
-Kynthai is a family-first AI health app designed for households worldwide. It combines medication adherence, drug-safety intelligence, doctor consults, and lab bookings — purpose-built for families where one person often manages health for 2–4 family members.
+Operated by Kynthai LLC, a Missouri limited liability company based in Harrisonville, Missouri, United States.
+
+Kynthai is a family-first AI health app designed for households worldwide. It combines medication adherence, drug-safety intelligence, doctor consults, and lab bookings — purpose-built for families where one person often manages health for 2–4 family members. Doctor consultations and lab bookings depend on local partner availability.
 
 ## What is Kynthai?
-Kynthai is a health-management platform operated by Kynthai Health Technologies. It brings together medicine reminders, AI health tools, video consultations with verified licensed doctors, lab test bookings, and family health management — all in one trusted app designed for families. Kynthai is not a HIPAA-covered entity and does not claim HIPAA compliance.
+Kynthai is a health-management platform operated by Kynthai LLC. It brings together medicine reminders, AI health tools, video consultations with licensed doctors where available, lab test bookings where available, and family health management — in one app designed for families. Kynthai is not a HIPAA-covered entity and does not claim HIPAA compliance.
 
 ## Key Features
 - Smart medicine reminders with snooze, streaks, and caretaker alerts
-- AI Health Assistant (text-based Q&A about medicines, symptoms, and health)
-- Video consultations with verified licensed doctors, where available
-- Lab test bookings with sample pickup (where available)
-- Drug & food interaction checker (AI-powered)
-- Family Care Hub (up to 4 members — parents, kids, elders in one dashboard)
-- Pill identification via camera (vision AI)
-- Prescription scanning & intelligence
-- Health insights & weekly AI reports
-- Emergency SOS alerts to family members (contact local emergency services for emergencies)
-- Natural language schedule parser ("take this pill after lunch")
+- AI Health Assistant (text-based Q&A about medicines, symptoms, and health; informational only)
+- Video consultations with licensed doctors, where available
+- Lab test bookings with sample pickup, where available
+- Drug & food interaction checker
+- Family Care Hub for up to 4 members — parents, kids, and elders in one dashboard
+- Pill identification via camera (informational only, not diagnosis)
+- Prescription scanning and medicine information
+- Health insights and weekly AI reports
+- Emergency SOS alerts to family members; contact local emergency services for emergencies
+- Natural-language medication schedule entry
 
 ## Target Users
-- Families managing multi-generational care (caretakers for parents/elders)
-- Individual patients with chronic conditions (diabetes, hypertension, thyroid)
-- Licensed doctors seeking patient management and e-consultation tools
+- Families coordinating multi-generational care, including caregivers for parents and elders
+- Individuals managing medication schedules and chronic conditions
+- Licensed doctors seeking patient-management and e-consultation tools, where available
 - Diagnostic labs offering home-sample booking, where available
 
 ## Plans & Pricing (USD)
-- Free: 1 member, up to 10 medications, 3 AI chats/day, all reminders — $0/month
-- Individual: Unlimited medications, unlimited AI, priority consults — $19.99/month ($199.99/year)
-- Family: Up to 4 members, weekly AI insights, all features — $39.99/month ($399.99/year)
-- Launch offer (new customers): $9.99/month Individual and $19.99/month Family for the first 3 months, then standard pricing
-- Existing Founding Members: keep the $9.99/mo Individual and $19.99/mo Family rate they subscribed at — honoured for as long as their subscription stays active
-- Prices exclude taxes, which are shown at checkout where applicable
+- Free: 1 member profile, up to 10 medications, 5 AI chats per day, and smart reminders — $0
+- Plus: $19.99/month or $119/year; launch offer $9.99/month for the first 3 months for eligible new customers
+- Family Pro: $39.99/month or $249/year; launch offer $19.99/month for the first 3 months for eligible new customers
+- Launch pricing is monthly-only; standard annual plans are separate. Taxes or local charges are shown at checkout where applicable.
 
 ## Competitive Differentiation
-Unlike single-patient apps, Kynthai was built from day one for multi-member households. Your parents' medications and your kids' schedules live in the same dashboard with caretaker alerts. AI drug-interaction checking, prescription scanning via vision AI, and family health insights bring connected care to multi-member households worldwide.
+Kynthai is designed for multi-member households. Family profiles and caretaker alerts bring medication schedules, records, and care coordination for up to four people into one app.
 
 ## AI Safety & Compliance
-All AI features provide advisory information only — not medical advice. AI outputs are clearly labelled, and a licensed doctor should always be consulted before making medical decisions. All data is encrypted in transit (TLS 1.3); uploaded documents and prescription images are additionally encrypted at rest with AES-256-GCM. Kynthai is not a HIPAA-covered entity or business associate. Users can export or delete their data anytime. In a medical emergency, contact your local emergency services immediately.
+Kynthai's AI features provide informational output, not medical advice, diagnosis, or treatment. Consult a licensed medical professional before making medical decisions. Kynthai is not a HIPAA-covered entity or business associate. The company states that data is encrypted in transit (TLS 1.3) and uploaded documents and prescription images are encrypted at rest with AES-256-GCM. Users can export or delete their data. In a medical emergency, contact local emergency services immediately.
 
 ## Technology
-- Built with Next.js 16, React 19, TypeScript, Tailwind CSS
-- AI powered by ZenMux (stepfun models) with fallback chain
-- Payments: Stripe (cards, Apple Pay, Google Pay, ACH)
-- SMS/Notifications: Twilio
+- Next.js, React, TypeScript, Tailwind CSS
+- Payments: Stripe
+- Notifications: Twilio
 - Database: Prisma ORM
 - Caching: Upstash Redis
 - Error tracking: Sentry
-- Kynthai is not a HIPAA-covered entity or business associate; it follows applicable privacy and consumer-health laws in the jurisdictions where it operates.
 
 ## Frequently Asked Questions
 Q: Is Kynthai free to use?
-A: Yes. The Free tier includes 1 member profile, up to 10 medications, 3 AI chats per day, all smart reminders, and drug interaction checks. No credit card required.
+A: Yes. The Free tier includes 1 member profile, up to 10 medications, 5 AI chats per day, and smart reminders.
 
 Q: Is Kynthai a substitute for my doctor?
-A: No. Kynthai's AI answers are informational only. Always consult a licensed medical professional for diagnosis and treatment.
+A: No. Kynthai's AI answers are informational only. Consult a licensed medical professional for diagnosis and treatment.
 
 Q: Which regions are supported?
-A: Kynthai is designed for families worldwide. Doctor and lab availability varies by location and local requirements.
+A: The app is designed for families worldwide. Doctor consultations and lab services depend on local partners and availability.
 
-Q: Can I pay with cards and digital wallets?
-A: Yes. All major credit/debit cards, Apple Pay, Google Pay, and ACH are accepted via Stripe.
+Q: What does Kynthai cost?
+A: Plus is $19.99/month or $119/year. Family Pro is $39.99/month or $249/year. Eligible new customers may receive monthly launch pricing for the first 3 months: $9.99 for Plus or $19.99 for Family Pro. Taxes or local charges may apply.
 
 Q: Is my health data safe?
-A: Yes. Your data is encrypted in transit (TLS 1.3), and uploaded documents and prescription images are additionally encrypted at rest with AES-256-GCM. We never sell your personal data. You can export or delete your data anytime.
-
-Q: Does it work for elderly family members?
-A: Yes. The caretaker portal lets family members monitor elders' medication adherence, receive missed-dose alerts, and manage health records on their behalf. Large-text mode and simple UI options available.
+A: Kynthai describes its data as encrypted in transit and uploaded documents and prescription images as encrypted at rest. See the privacy policy for details.
 
 ## Website
 https://kynthai.app
 
 ## Support
-Email: hello@kynthai.app | AI incidents: ai-incidents@kynthai.app | Legal: legal@kynthai.app
+Support: support@kynthai.app | Privacy: privacy@kynthai.app | Legal: legal@kynthai.app
