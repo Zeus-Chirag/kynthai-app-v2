@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const FACTS = [
   ['Product', 'Kynthai — family health management app (web and Android)'],
   ['Operated by', 'Kynthai LLC, a Missouri limited liability company'],
-  ['Location', 'Harrisonville, Missouri, United States'],
+  ['Location', '117 S Lexington St, Suite 100, Harrisonville, Missouri 64701, United States'],
   ['Built for', 'Households where one person coordinates care for 2–4 members'],
   ['Core features', 'Medication reminders, interaction checks, AI Health Assistant, doctor video consults, lab bookings, family dashboard'],
   ['Plans', 'Free · Plus $19.99/mo or $119/yr · Family Pro $39.99/mo or $249/yr'],

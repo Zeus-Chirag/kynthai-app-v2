@@ -126,8 +126,10 @@ const ORG_SCHEMA = {
   legalName: 'Kynthai LLC',
   address: {
     '@type': 'PostalAddress',
+    streetAddress: '117 S Lexington St, Suite 100',
     addressLocality: 'Harrisonville',
     addressRegion: 'MO',
+    postalCode: '64701',
     addressCountry: 'US',
   },
   founder: { '@type': 'Person', name: 'Chirag Koshti' },
