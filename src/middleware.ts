@@ -53,7 +53,12 @@ function ensureEnvValidated(): void {
     envValidated = true;
     return;
   }
-  validateEnv();
+  try {
+    validateEnv();
+  } catch (e) {
+    // Never let env validation crash the edge middleware and take down the whole site.
+    console.warn('[middleware] env validation failed:', (e as any)?.message ?? e);
+  }
   envValidated = true;
 }
 
