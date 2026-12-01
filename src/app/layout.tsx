@@ -71,6 +71,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    site: '@kynthai',
+    creator: '@kynthai',
     title: "Kynthai — Your family's health, connected.",
     description:
       "Smart reminders, doctor consultations, and lab tests—all in one place. Privacy-first care for families managing care together.",

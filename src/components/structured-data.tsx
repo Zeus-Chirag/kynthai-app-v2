@@ -19,6 +19,8 @@ const KYNTHAI_CONTACT = {
 // are live; never invent or infer social URLs.
 const SOCIAL_PROFILES = ['https://www.linkedin.com/company/kynthai/'] as const
 
+const LAST_CONTENT_UPDATE = '2026-12-01'
+
 const WEBSITE_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -205,6 +207,8 @@ function webPageSchema(pathname: string) {
     accessibilitySummary:
       'Designed for keyboard navigation and screen readers; accessibility is an ongoing effort.',
     isPartOf: { '@id': `${BASE_URL}/#website` },
+    datePublished: '2025-01-01',
+    dateModified: LAST_CONTENT_UPDATE,
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', '[data-speakable]'],
