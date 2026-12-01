@@ -54,7 +54,7 @@ export default function FamilyHealthManagementArticle() {
         Informational content about family health coordination. Not medical advice.
       </p>
 
-      <StructuredData includeSiteIdentity={false} pathname="/learn/family-health-management" medical />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/family-health-management" />
       <div className="mt-8">
         <Link className="text-emerald-700 underline" href="/learn">← Back to guides</Link>
       </div>

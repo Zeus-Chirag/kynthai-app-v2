@@ -53,7 +53,7 @@ export default function MedicationRemindersArticle() {
         follow your prescriber&apos;s instructions and ask a clinician before changing a regimen.
       </p>
 
-      <StructuredData includeSiteIdentity={false} pathname="/learn/medication-reminders" medical />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/medication-reminders" />
       <div className="mt-8">
         <Link className="text-emerald-700 underline" href="/learn">← Back to guides</Link>
       </div>

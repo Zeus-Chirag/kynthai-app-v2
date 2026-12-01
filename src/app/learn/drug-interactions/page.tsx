@@ -52,7 +52,7 @@ export default function DrugInteractionsArticle() {
         Informational content about interactions. Not medical advice.
       </p>
 
-      <StructuredData includeSiteIdentity={false} pathname="/learn/drug-interactions" medical />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/drug-interactions" />
       <div className="mt-8">
         <Link className="text-emerald-700 underline" href="/learn">← Back to guides</Link>
       </div>
