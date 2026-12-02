@@ -3,7 +3,7 @@ import { FeedbackClient } from './feedback-client';
 import { ErrorBoundary } from '@/components/kynthai/error-boundary';
 
 export const metadata: Metadata = {
-  title: 'Feedback | Kynthai',
+  title: { absolute: 'Feedback | Kynthai' },
   description: 'Share your feedback with us',
 };
 
