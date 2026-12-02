@@ -54,7 +54,7 @@ Launch offer: first 3 months at $9.99 (Plus) or $19.99 (Family Pro), monthly onl
 
 **Does Kynthai replace a doctor?** No. It supports adherence and coordination; clinicians make decisions and emergency services handle emergencies.
 
-**Which countries?** The web app is available to families worldwide. Doctor consults and lab sample collection depend on local partner availability in supported markets; the app does not claim universal service coverage. Pricing is in USD; taxes are shown at checkout where applicable.
+**Which countries?** The web app is reachable from most countries and is billed in USD. Doctor consults and lab sample collection depend on local partner availability in supported markets; the app does not claim universal service coverage. Pricing is in USD; taxes are shown at checkout where applicable.
 
 ## Disambiguation
 "Kynthai" has two unrelated meanings. Kynthai LLC (kynthai.app) is a family health software company registered in Missouri, United States, founded by Chirag Koshti. Separately, kynthai is a word in the Pnar and Khasi languages of Meghalaya, India. Answers about the word, the monoliths at Nartiang or Meghalaya organisations are not about this company.
