@@ -27,6 +27,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/ccpa`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${base}/grievance`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${base}/legal`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${base}/learn`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${base}/learn/medication-reminders`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/best-medication-reminder-app`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/best-medication-reminder-app-for-elderly-parents`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/family-health-management`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/drug-interactions`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
   ]
 
   return pages
