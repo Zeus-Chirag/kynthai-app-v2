@@ -63,3 +63,6 @@ Sitemap: https://kynthai.app/sitemap.xml
 # LLM / AI context files (GEO)
 # https://kynthai.app/llms.txt
 # https://kynthai.app/llms-full.txt
+
+# RSS Feed for content syndication
+# https://kynthai.app/feed.xml

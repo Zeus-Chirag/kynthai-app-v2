@@ -91,6 +91,18 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: 'https://kynthai.app',
+    types: {
+      'application/rss+xml': '/feed.xml',
+    },
+  },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '',
+    yandex: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION || '',
+    yahoo: process.env.NEXT_PUBLIC_YAHOO_VERIFICATION || '',
+    other: {
+      'msvalidate.01': process.env.NEXT_PUBLIC_BING_VERIFICATION || '',
+      'apple-domain-verification': process.env.NEXT_PUBLIC_APPLE_SITE_VERIFICATION || '',
+    },
   },
 };
 
