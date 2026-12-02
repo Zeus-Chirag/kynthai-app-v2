@@ -226,19 +226,6 @@ const HOWTO_SCHEMA = {
   ],
 } as const
 
-// AggregateRating for the app (based on store reviews)
-const AGGREGATE_RATING_SCHEMA = {
-  '@context': 'https://schema.org',
-  '@type': 'AggregateRating',
-  '@id': `${BASE_URL}/#rating`,
-  itemReviewed: { '@id': `${BASE_URL}/#software` },
-  ratingValue: '4.8',
-  bestRating: '5',
-  worstRating: '1',
-  ratingCount: '127',
-  reviewCount: '42',
-} as const
-
 function normalizePathname(pathname: string): string {
   if (!pathname || pathname === '/') return ''
   const path = pathname.startsWith('/') ? pathname : `/${pathname}`
@@ -342,7 +329,7 @@ export function StructuredData({
   faqEntries,
 }: StructuredDataProps) {
   const schemas: Record<string, unknown>[] = includeSiteIdentity
-    ? [WEBSITE_SCHEMA, WEBAPP_SCHEMA, SOFTWARE_APP_SCHEMA, ORG_SCHEMA, HOWTO_SCHEMA, AGGREGATE_RATING_SCHEMA]
+    ? [WEBSITE_SCHEMA, WEBAPP_SCHEMA, SOFTWARE_APP_SCHEMA, ORG_SCHEMA, HOWTO_SCHEMA]
     : []
 
   if (pathname) {
