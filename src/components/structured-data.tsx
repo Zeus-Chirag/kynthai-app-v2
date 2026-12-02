@@ -1,4 +1,6 @@
-const SOCIAL_PROFILES = ['https://www.linkedin.com/company/kynthai/', 'https://www.wikidata.org/wiki/Q142354672', 'https://github.com/chiragkoshti3101-blip/kynthai-app-v2'] as constimport type { FaqEntry } from '@/components/kynthai/faq-data'
+import type { FaqEntry } from '@/components/kynthai/faq-data'
+
+const SOCIAL_PROFILES = ['https://www.linkedin.com/company/kynthai/', 'https://www.wikidata.org/wiki/Q142354672', 'https://github.com/chiragkoshti3101-blip/kynthai-app-v2'] as const
 
 /**
  * StructuredData — Server Component.
@@ -15,9 +17,8 @@ const KYNTHAI_CONTACT = {
   email: 'privacy@kynthai.app',
 } as const
 
-// Only list profiles that actually exist. Empty until official social profiles
-// are live; never invent or infer social URLs.
-const SOCIAL_PROFILES = ['https://www.linkedin.com/company/kynthai/'] as const
+// Only list profiles that actually exist.
+// Wikidata and GitHub repo added for entity consistency (GEO).
 
 const LAST_CONTENT_UPDATE = '2026-12-01'
 

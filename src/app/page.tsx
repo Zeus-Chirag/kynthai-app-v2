@@ -57,4 +57,16 @@ export const revalidate = 60
 /**
  * Root page.
  *
- * Renders the real landing on the se
+ * Renders the real landing on the server: the same tree the client hydrates,
+ * so there is no SEO-fallback → interactive swap after load. `LandingRoute` is
+ * a client component (it needs the router and the app store), but it is still
+ * server-rendered, which is what keeps the first paint stable.
+ */
+export default function RootPage() {
+  return (
+    <>
+      <StructuredData includeSiteIdentity={false} pathname="/" faqEntries={HOME_FAQS} />
+      <LandingRoute />
+    </>
+  )
+}
