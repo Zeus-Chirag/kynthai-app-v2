@@ -1,4 +1,4 @@
-import type { FaqEntry } from '@/components/kynthai/faq-data'
+const SOCIAL_PROFILES = ['https://www.linkedin.com/company/kynthai/', 'https://www.wikidata.org/wiki/Q142354672', 'https://github.com/chiragkoshti3101-blip/kynthai-app-v2'] as constimport type { FaqEntry } from '@/components/kynthai/faq-data'
 
 /**
  * StructuredData — Server Component.
