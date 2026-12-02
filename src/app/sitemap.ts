@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/learn/drug-interactions`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/glossary`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/vs/medisafe`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/vs/mytherapy`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/what-is-kynthai`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/features`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${base}/faq`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
@@ -42,6 +43,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/learn/caregiver-medication-management`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn/pill-organizer-vs-medication-app`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn/family-health-tracking`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/state-of-medication-adherence`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${base}/press`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${base}/resources`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${base}/link-to-us`, lastModified: now, changeFrequency: 'monthly', priority: 0.5 },
   ]
 
   return pages

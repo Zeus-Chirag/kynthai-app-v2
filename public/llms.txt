@@ -98,6 +98,10 @@ Kynthai publishes free educational guides on medication management, family healt
 - https://kynthai.app/learn/caregiver-medication-management — Tools and strategies for caregivers managing medications remotely
 - https://kynthai.app/learn/pill-organizer-vs-medication-app — Comparing pill organizers and medication reminder apps
 - https://kynthai.app/learn/family-health-tracking — How to track and manage family health records and medications
+- https://kynthai.app/learn/state-of-medication-adherence — State of Medication Adherence 2026: statistics, costs, and interventions
+- https://kynthai.app/press — Press Kit: media resources, logos, and company information
+- https://kynthai.app/resources — Curated health resources for medication management and family health
+- https://kynthai.app/link-to-us — Link to Kynthai: badges, banners, and embed codes
 - https://kynthai.app/glossary — Glossary of health and medication terms
 - https://kynthai.app/what-is-kynthai — What is Kynthai: the family health app explained
 

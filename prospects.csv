@@ -1,0 +1,31 @@
+rank,referring_domain,domain_authority,links_to_count,links_to_competitors,sample_anchor,link_type,outreach_angle,score
+1,referralmd.com,High,0,"Medisafe",healthcare technology blog,Guest post,"How AI medication reminders improve patient adherence in family care",95
+2,telehealth.org,High,0,"Medisafe",health IT blog,Guest post,"Digital health tools for family medication management",93
+3,entrepreneur.com,82,0,"Medisafe",business media,Pitch,"Health tech startup story: Kynthai's privacy-first family health platform",90
+4,popsci.com,81,0,"Medisafe",science media,Pitch,"The science of medication adherence and smart reminders",88
+5,builtin.com,74,0,"Medisafe",tech jobs,Company profile,"Kynthai: Privacy-first family health management startup",85
+6,writeforushealth.com,50+,0,"Medisafe + PillPack",health blog,Guest post,"Family medication management: beyond pill organizers",82
+7,healthcarereaders.com,Medium,0,"Medisafe",healthcare blog,Guest post,"Digital health tools for seniors and caregivers",80
+8,healtheh.com,Medium,0,"Medisafe",health wellness,Guest post,"Medication safety for elderly parents: a caregiver's guide",78
+9,inhealthfitness.com,Medium,0,"Medisafe + PillPack",health fitness,Email pitch,"Health tech and family wellness: the Kynthai approach",75
+10,pharmfdainfo.com,Medium,0,"Medisafe + PillPack",pharma blog,Paid guest post,"Medication adherence: technology meets pharmacy practice",73
+11,credihealth.com,High,0,"Medisafe",health platform,Email pitch,"Family health management in the digital age",72
+12,medichat.in,Medium,0,"Medisafe",health tech,Submit pitch,"AI-powered medication management for families",70
+13,medfitnetwork.org,Medium,0,"PillPack",senior fitness,Guest post,"Medication reminders for active seniors and caregivers",68
+14,agingcare.com,High,0,"PillPack",senior care,Resource inclusion,"Caregiver tools for medication management",85
+15,aarp.org,High,0,"PillPack",senior advocacy,Resource inclusion,"Family health apps for caregivers: what to look for",83
+16,caregiveraction.org,Medium,0,"PillPack",caregiver support,Guest post,"Digital tools for family caregivers managing medications",75
+17,alternativeto.net,High,0,"Medisafe",app comparison,Submit listing,"Kynthai as Medisafe alternative: privacy-first family health",90
+18,slant.co,Medium,0,"Medisafe",app comparison,Submit listing,"Best medication reminder apps: Kynthai vs Medisafe",80
+19,g2.com,High,0,"Medisafe + PillPack",software reviews,Create profile,"Kynthai: Family health management software",88
+20,capterra.com,High,0,"Medisafe + PillPack",software reviews,Create profile,"Kynthai health management platform listing",85
+21,getapp.com,Medium,0,"Medisafe + PillPack",software reviews,Create profile,"Kynthai app directory listing",78
+22,themighty.com,4.79,0,"None",health community,Guest post,"Family health management for chronic conditions",70
+23,nesslabs.com,4.49,0,"None",productivity,Guest post,"Building healthy family routines with smart reminders",68
+24,healthmanagement.org,4.11,0,"None",health management,Guest post,"Digital family health coordination",65
+25,purehealthyliving.com,4.02,0,"None",health lifestyle,Guest post,"Medication adherence tips for busy families",63
+26,therapist.com,3.91,0,"None",mental health,Guest post,"Family health and mental wellness connection",60
+27,healthgk.com,3.58,0,"None",health general,Guest post,"Smart medication reminders for families",58
+28,thewellnesssociety.org,3.15,0,"None",wellness,Guest post,"Wellness and medication management",55
+29,healthcarereaders.com,3.02,0,"None",healthcare news,Guest post,"Healthcare technology trends in family care",53
+30,yourhealthmagazine.net,2.88,0,"None",health magazine,Guest post,"Family health management tools",50
