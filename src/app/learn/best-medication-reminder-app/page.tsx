@@ -2,6 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { StructuredData } from '@/components/structured-data'
 
+const FAQS = [
+  { q: 'What is the best medication reminder app in 2026?', a: 'The best medication reminder app depends on your needs. Kynthai offers medication reminders, caregiver alerts, drug interaction checking, family sharing, doctor consultations, and lab test booking — all in a privacy-first app with no ads.' },
+  { q: 'Is there a free medication reminder app?', a: 'Yes. Kynthai offers a free tier with medication reminders, drug interaction checks, and up to 10 medications. Medisafe and MyTherapy also offer free tiers with limitations.' },
+  { q: 'Which medication reminder app has caregiver alerts?', a: 'Kynthai provides caregiver alerts when doses are missed, with family sharing for multiple caregivers. Medisafe offers caregiver alerts on paid plans.' },
+  { q: 'Can a medication reminder app check drug interactions?', a: 'Yes. Kynthai includes built-in drug interaction checking. Medisafe offers interaction checks on paid plans. MyTherapy does not include interaction checking.' },
+]
+
 export const metadata: Metadata = {
   title: 'Best Medication Reminder App (2026) — Features, Pricing & Comparison',
   description:
@@ -29,7 +36,7 @@ export const metadata: Metadata = {
 export default function BestMedicationReminderAppPage() {
   return (
     <>
-      <StructuredData includeSiteIdentity={false} pathname="/learn/best-medication-reminder-app" pageType="Article" />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/best-medication-reminder-app" pageType="Article" faqEntries={FAQS} />
       <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
         <p className="text-sm font-medium text-emerald-600">
           <Link href="/">Kynthai</Link> · <Link href="/learn">Learn</Link> · Best Medication Reminder App

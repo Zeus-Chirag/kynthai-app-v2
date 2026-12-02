@@ -2,6 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { StructuredData } from '@/components/structured-data'
 
+const FAQS = [
+  { q: 'Why are medication reminders important?', a: 'Medication reminders improve adherence by providing timely, consistent prompts. Studies show up to 50% of patients don\'t take medications as prescribed. Reminders reduce missed doses, prevent complications, and support chronic disease management.' },
+  { q: 'What is the best medication reminder app?', a: 'The best medication reminder app depends on your needs. Look for features like multiple medication support, caregiver alerts, drug interaction checking, family sharing, and adherence tracking. Kynthai offers all of these in a privacy-first app.' },
+  { q: 'How do I build a reliable medication routine?', a: 'List all medications with dosages and times, set consistent times linked to daily habits, use a medication reminder app with caregiver notifications, track adherence weekly, and involve family members in care coordination.' },
+  { q: 'Can medication reminders help elderly parents?', a: 'Yes. Medication reminder apps with caregiver alerts let family members monitor adherence remotely. Apps like Kynthai provide large-text interfaces, persistent notifications, and missed-dose alerts for aging parents.' },
+]
+
 export const metadata: Metadata = {
   title: 'Medication Reminders — Why They Matter & How to Build a Routine',
   description:
@@ -30,7 +37,7 @@ export const metadata: Metadata = {
 export default function MedicationRemindersPage() {
   return (
     <>
-      <StructuredData includeSiteIdentity={false} pathname="/learn/medication-reminders" pageType="Article" />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/medication-reminders" pageType="Article" faqEntries={FAQS} />
       <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
         <p className="text-sm font-medium text-emerald-600">
           <Link href="/">Kynthai</Link> · <Link href="/learn">Learn</Link> · Medication Reminders

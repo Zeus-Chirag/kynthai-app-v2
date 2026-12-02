@@ -2,6 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { StructuredData } from '@/components/structured-data'
 
+const FAQS = [
+  { q: 'What is family health management?', a: 'Family health management means coordinating medications, appointments, lab tests, and care across multiple family members using digital tools. It helps one person (often an adult child) manage health for the whole household.' },
+  { q: 'How do I manage medications for my whole family?', a: 'Create a shared medication list for each family member, use a single app for reminders and tracking, assign a care coordinator, set up caregiver notifications, and review medications monthly.' },
+  { q: 'What tools help with family health coordination?', a: 'Apps like Kynthai provide medication reminders with caregiver alerts, drug interaction checking, doctor consultations, lab test booking, and family sharing — all in one privacy-first platform.' },
+  { q: 'How do I share health information securely with family?', a: 'Use an app with privacy controls that let each family member decide what data is shared. Kynthai provides encrypted data storage, no ads, and granular sharing permissions.' },
+]
+
 export const metadata: Metadata = {
   title: 'Family Health Management — Coordinate Care, Medications & Appointments',
   description:
@@ -29,7 +36,7 @@ export const metadata: Metadata = {
 export default function FamilyHealthManagementPage() {
   return (
     <>
-      <StructuredData includeSiteIdentity={false} pathname="/learn/family-health-management" pageType="Article" />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/family-health-management" pageType="Article" faqEntries={FAQS} />
       <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
         <p className="text-sm font-medium text-emerald-600">
           <Link href="/">Kynthai</Link> · <Link href="/learn">Learn</Link> · Family Health Management

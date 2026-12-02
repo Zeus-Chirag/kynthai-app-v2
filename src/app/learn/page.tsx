@@ -2,6 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { StructuredData } from '@/components/structured-data'
 
+const FAQS = [
+  { q: 'What is Kynthai?', a: 'Kynthai is a family-first health app for medication reminders, drug interaction checking, doctor consultations, lab test booking, and family health management. It supports up to 4 family member profiles in one account.' },
+  { q: 'Is Kynthai free?', a: 'Yes. The Free tier includes 1 member profile, up to 10 medications, 3 AI chats per day, all smart reminders, and drug interaction checks. No credit card required.' },
+  { q: 'Does Kynthai check drug interactions?', a: 'Yes. Kynthai includes built-in drug interaction checking that flags potential interactions when you add new medications.' },
+  { q: 'Can Kynthai help manage medications for elderly parents?', a: 'Yes. Kynthai provides caregiver alerts, family sharing, large-text interfaces, and remote monitoring for aging parents.' },
+]
+
 export const metadata: Metadata = {
   title: 'Learn — Medication Reminders, Health Management & More',
   description:
@@ -30,7 +37,7 @@ export const metadata: Metadata = {
 export default function LearnPage() {
   return (
     <>
-      <StructuredData includeSiteIdentity={false} pathname="/learn" pageType="CollectionPage" />
+      <StructuredData includeSiteIdentity={false} pathname="/learn" pageType="CollectionPage" faqEntries={FAQS} />
       <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
         <p className="text-sm font-medium text-emerald-600">
           <Link href="/">Kynthai</Link> · Learn

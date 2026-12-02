@@ -2,6 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { StructuredData } from '@/components/structured-data'
 
+const FAQS = [
+  { q: 'What is a drug interaction?', a: 'A drug interaction occurs when one medication changes how another medication works, making it less effective, increasing side effects, or causing new health problems. Interactions can occur between prescription drugs, OTC medications, supplements, and food.' },
+  { q: 'How do I check for drug interactions?', a: 'Use a medication app with built-in interaction checking (like Kynthai), ask your pharmacist, consult your doctor, use online interaction checkers, and keep an updated medication list.' },
+  { q: 'Who is at highest risk for drug interactions?', a: 'Seniors taking 5+ medications (polypharmacy), patients with chronic conditions, people using multiple pharmacies or doctors, those taking supplements alongside prescriptions, and individuals with impaired liver or kidney function.' },
+  { q: 'Can food interact with medications?', a: 'Yes. Certain foods affect medication absorption. For example, calcium can reduce absorption of some antibiotics, and grapefruit juice can interfere with drug metabolism. Always check food-drug interactions with your pharmacist.' },
+]
+
 export const metadata: Metadata = {
   title: 'Drug Interactions — What They Are & How to Check for Them',
   description:
@@ -29,7 +36,7 @@ export const metadata: Metadata = {
 export default function DrugInteractionsPage() {
   return (
     <>
-      <StructuredData includeSiteIdentity={false} pathname="/learn/drug-interactions" pageType="Article" />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/drug-interactions" pageType="Article" faqEntries={FAQS} />
       <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
         <p className="text-sm font-medium text-emerald-600">
           <Link href="/">Kynthai</Link> · <Link href="/learn">Learn</Link> · Drug Interactions

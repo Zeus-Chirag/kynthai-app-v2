@@ -2,6 +2,13 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { StructuredData } from '@/components/structured-data'
 
+const FAQS = [
+  { q: 'What is the best medication reminder app for elderly parents?', a: 'Look for an app with large readable text, simple interface, persistent notifications, caregiver alerts, drug interaction checking, and family sharing. Kynthai offers all of these features in a privacy-first app.' },
+  { q: 'How do I set up medication reminders for my aging parent?', a: 'Gather all prescription bottles, enter each medication with correct schedule into the app, enable caregiver notifications on your phone, do a test run for 3-5 days, and review adherence weekly.' },
+  { q: 'Can I monitor my parent\'s medication adherence remotely?', a: 'Yes. Apps like Kynthai let caregivers receive alerts when doses are missed and view adherence history from their own phone, even from a distance.' },
+  { q: 'Are medication reminder apps safe for seniors?', a: 'Yes, when they use encrypted data, don\'t sell personal health data, and provide clear privacy controls. Kynthai is privacy-first with no ads and encrypted data.' },
+]
+
 export const metadata: Metadata = {
   title: 'Best Medication Reminder App for Elderly Parents (2026)',
   description:
@@ -29,7 +36,7 @@ export const metadata: Metadata = {
 export default function BestAppForElderlyParentsPage() {
   return (
     <>
-      <StructuredData includeSiteIdentity={false} pathname="/learn/best-medication-reminder-app-for-elderly-parents" pageType="Article" />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/best-medication-reminder-app-for-elderly-parents" pageType="Article" faqEntries={FAQS} />
       <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
         <p className="text-sm font-medium text-emerald-600">
           <Link href="/">Kynthai</Link> · <Link href="/learn">Learn</Link> · Best App for Elderly Parents
