@@ -192,14 +192,16 @@ function breadcrumbSchema(pathname: string) {
   }
 }
 
-function webPageSchema(pathname: string) {
+type PageType = 'WebPage' | 'Article' | 'CollectionPage' | 'AboutPage' | 'ContactPage'
+
+function webPageSchema(pathname: string, pageType: PageType = 'WebPage') {
   const normalizedPath = normalizePathname(pathname)
   const url = `${BASE_URL}${normalizedPath}`
   const isFaq = normalizedPath === '/faq'
 
   return {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
+    '@type': pageType,
     '@id': `${url || BASE_URL}#webpage`,
     name: isFaq ? 'Frequently asked questions — Kynthai' : "Kynthai — Your family's health, connected.",
     description: isFaq
@@ -244,6 +246,8 @@ interface StructuredDataProps {
   includeSiteIdentity?: boolean
   /** Adds route-specific WebPage and breadcrumb schema. */
   pathname?: string
+  /** Page entity type: Article for guides, CollectionPage for hubs. */
+  pageType?: PageType
   /** Include only FAQs that are actually rendered on this route. */
   faqEntries?: readonly FaqEntry[]
 }
@@ -251,6 +255,7 @@ interface StructuredDataProps {
 export function StructuredData({
   includeSiteIdentity = true,
   pathname,
+  pageType = 'WebPage',
   faqEntries,
 }: StructuredDataProps) {
   const schemas: Record<string, unknown>[] = includeSiteIdentity
@@ -258,7 +263,7 @@ export function StructuredData({
     : []
 
   if (pathname) {
-    schemas.push(webPageSchema(pathname), breadcrumbSchema(pathname))
+    schemas.push(webPageSchema(pathname, pageType), breadcrumbSchema(pathname))
   }
 
   if (pathname && faqEntries?.length) {
