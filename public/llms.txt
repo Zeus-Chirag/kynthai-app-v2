@@ -16,13 +16,21 @@ Kynthai is a health-management platform operated by Kynthai LLC. It brings toget
 - AI Health Assistant (text-based Q&A about medicines, symptoms, and health)
 - Video consultations with verified licensed doctors, where available
 - Lab test bookings with sample pickup (where available)
-- Drug & food interaction checker (AI-powered)
+- Drug & food interaction checker (AI-powered, informational only)
 - Family Care Hub (up to 4 members — parents, kids, elders in one dashboard)
 - Pill identification via camera (vision AI)
 - Prescription scanning & intelligence
 - Health insights & weekly AI reports
 - Emergency SOS alerts to family members (contact local emergency services for emergencies)
 - Natural language schedule parser ("take this pill after lunch")
+
+## Detailed Feature Pages
+- https://kynthai.app/features/medication-reminders — Medication reminders: scheduling, alerts, adherence tracking
+- https://kynthai.app/features/caregiver-alerts — Caregiver alerts: missed-dose escalation, family dashboard
+- https://kynthai.app/features/prescription-scanning — Prescription scanning: camera-based medication entry
+- https://kynthai.app/features/drug-interactions — Drug interaction checker: limitations and how it works
+- https://kynthai.app/features/doctor-consultations — Doctor consultations: verification, booking, privacy
+- https://kynthai.app/features/lab-booking — Lab test booking: at-home collection, availability
 
 ## Target Users
 - Families managing multi-generational care (caretakers for parents/elders)
@@ -62,7 +70,7 @@ Q: Is Kynthai a substitute for my doctor?
 A: No. Kynthai's AI answers are informational only. Always consult a licensed medical professional for diagnosis and treatment.
 
 Q: Which regions are supported?
-A: Kynthai is designed for families worldwide. Doctor and lab availability varies by location and local requirements.
+A: The web app is reachable from most countries and is billed in USD. Doctor video consults and lab sample collection depend on local partner availability and licensing, so those two features are only shown where they work. Medication reminders, AI health tools, and drug interaction checks work regardless of location.
 
 Q: Can I pay with cards and digital wallets?
 A: Yes. All major credit/debit cards, Apple Pay, Google Pay, and ACH are accepted via Stripe.

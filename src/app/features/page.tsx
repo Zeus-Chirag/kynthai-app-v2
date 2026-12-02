@@ -31,22 +31,37 @@ const FEATURES = [
   {
     title: 'Medication reminders',
     body: 'Schedule doses, full-screen Taken/Skip when the app is open, and system alerts when enabled on the device.',
+    href: '/features/medication-reminders',
   },
   {
-    title: 'Family & caretakers',
+    title: 'Caregiver alerts',
     body: 'Manage family members and escalate missed doses so caretakers stay in the loop.',
+    href: '/features/caregiver-alerts',
   },
   {
-    title: 'Doctor portal',
-    body: 'Consult requests with accept/decline style notifications and patient updates.',
+    title: 'Prescription scanning',
+    body: 'Photograph a prescription label and AI extracts medication names, doses, and schedules.',
+    href: '/features/prescription-scanning',
   },
   {
-    title: 'Lab portal',
-    body: 'Bookings and status updates for diagnostic partners and patients.',
+    title: 'Drug interaction checker',
+    body: 'Flags potential interactions between medications, supplements, and food before a dose is taken.',
+    href: '/features/drug-interactions',
+  },
+  {
+    title: 'Doctor consultations',
+    body: 'Consult requests with accept/decline style notifications, video visits, and digital prescriptions.',
+    href: '/features/doctor-consultations',
+  },
+  {
+    title: 'Lab test booking',
+    body: 'Bookings and status updates for diagnostic partners and patients, with at-home sample collection.',
+    href: '/features/lab-booking',
   },
   {
     title: 'Android app',
     body: 'Install from kynthai.app/download for stronger closed-app notification support.',
+    href: '/download',
   },
 ]
 
@@ -65,8 +80,13 @@ export default function FeaturesPage() {
       <div className="mt-10 space-y-6">
         {FEATURES.map((f) => (
           <section key={f.title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <h2 className="text-lg font-semibold text-slate-900">{f.title}</h2>
+            <h2 className="text-lg font-semibold text-slate-900">
+              <Link href={f.href} className="hover:text-emerald-700">{f.title}</Link>
+            </h2>
             <p className="mt-2 text-slate-600">{f.body}</p>
+            <Link href={f.href} className="mt-2 inline-block text-sm text-emerald-700 underline">
+              Learn more →
+            </Link>
           </section>
         ))}
       </div>

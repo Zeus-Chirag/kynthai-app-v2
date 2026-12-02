@@ -611,11 +611,11 @@ export function TermsOfService() {
       <p>Kynthai offers the following subscription tiers:</p>
       <ul>
         <li><strong>Free:</strong> Limited AI features (3 AI chats/day), basic medication tracking, family profiles for 1 member.</li>
-        <li><strong>Individual:</strong> $19.99/month or $199.99/year — unlimited AI consultations, drug interactions, weekly health insights, up to 4 family members.</li>
-        <li><strong>Family:</strong> $39.99/month or $399.99/year — Includes all Individual features, plus caretaker dashboard, shared lab reports, family health journal, priority support.</li>
+        <li><strong>Plus:</strong> $19.99/month or $119/year — unlimited AI consultations, drug interactions, weekly health insights, 1 member profile.</li>
+        <li><strong>Family Pro:</strong> $39.99/month or $249/year — Includes all Plus features, up to 4 member profiles, caretaker dashboard, shared lab reports, family health journal, priority support.</li>
       </ul>
       <p><strong>Launch offer.</strong> New subscribers may be offered a promotional rate of
-        $9.99/month (Individual) or $19.99/month (Family) for the first 3 billing months. The
+        $9.99/month (Plus) or $19.99/month (Family Pro) for the first 3 billing months. The
         standard price above applies automatically from the fourth month. The renewal price and
         date are shown before you complete checkout.</p>
       <p><strong>Founding members.</strong> Members who subscribed under our earlier founding-member

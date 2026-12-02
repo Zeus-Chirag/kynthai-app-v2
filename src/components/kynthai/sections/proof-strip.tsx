@@ -33,7 +33,7 @@ export function ProofStrip() {
     },
     {
       icon: Globe,
-      label: 'Built for families everywhere',
+      label: 'Built for US households',
       sub: 'Family-first workflows · privacy controls',
       accent: 'border-emerald-500/30 bg-emerald-500/5',
     },

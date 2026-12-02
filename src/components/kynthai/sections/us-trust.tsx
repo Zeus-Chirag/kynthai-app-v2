@@ -31,7 +31,7 @@ function USTrust() {
     {
       icon: Globe,
       label: 'Family-First Product',
-      sub: 'Built for families everywhere',
+      sub: 'Built for US households (1–4 members)',
       description: 'Connected care · privacy controls',
     },
   ];

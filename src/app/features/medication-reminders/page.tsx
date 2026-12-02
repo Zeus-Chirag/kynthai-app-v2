@@ -1,0 +1,113 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { StructuredData } from '@/components/structured-data'
+
+export const metadata: Metadata = {
+  title: 'Medication Reminders — How Kynthai Helps You Never Miss a Dose',
+  description:
+    'Kynthai medication reminders: schedule doses, get smart alerts, track adherence, and escalate missed doses to caregivers. Free to start.',
+  alternates: { canonical: 'https://kynthai.app/features/medication-reminders' },
+  openGraph: {
+    title: 'Kynthai Medication Reminders',
+    description: 'Smart medication reminders with caregiver alerts and adherence tracking.',
+    url: 'https://kynthai.app/features/medication-reminders',
+    siteName: 'Kynthai',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Kynthai medication reminders' }],
+    type: 'website',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Kynthai Medication Reminders',
+    description: 'Smart medication reminders with caregiver alerts and adherence tracking.',
+    images: ['/og-image.png'],
+  },
+  robots: { index: true, follow: true },
+}
+
+const STATUS = [
+  { feature: 'Scheduled dose reminders', status: 'Live', note: 'Web + Android push notifications' },
+  { feature: 'Full-screen Taken/Skip prompt (web)', status: 'Live', note: 'When the app is open in browser' },
+  { feature: 'OS-level closed-app alerts', status: 'Live (Android only)', note: 'Requires APK from /download' },
+  { feature: 'Caretaker escalation on missed dose', status: 'Live', note: 'Family Pro plan' },
+  { feature: 'Adherence streaks & weekly summary', status: 'Live', note: 'All plans' },
+  { feature: 'Snooze & reschedule', status: 'Live', note: 'All plans' },
+  { feature: 'iOS closed-app push (APNs)', status: 'Not yet available', note: 'Use Safari Add to Home Screen for now' },
+] as const
+
+export default function MedicationRemindersPage() {
+  return (
+    <>
+      <StructuredData includeSiteIdentity={false} pathname="/features/medication-reminders" />
+      <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
+        <p className="text-sm font-medium text-emerald-600">
+          <Link href="/">Kynthai</Link> · <Link href="/features">Features</Link> · Medication Reminders
+        </p>
+        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">Medication Reminders</h1>
+        <p className="mt-4 text-lg text-slate-600">
+          Never miss a dose. Kynthai schedules your medications, sends smart alerts, tracks adherence,
+          and escalates missed doses to caregivers — all in one account.
+        </p>
+
+        <h2 className="mt-10 text-xl font-semibold text-slate-900">How it works</h2>
+        <ol className="mt-4 list-decimal space-y-3 pl-5 text-slate-700">
+          <li>Add a medication with name, dose, and schedule (daily, weekly, custom, or as-needed).</li>
+          <li>Kynthai creates reminder events for each scheduled dose.</li>
+          <li>When a dose is due, you receive a notification — full-screen Taken/Skip prompt in the browser, or an OS-level alert on Android.</li>
+          <li>Mark the dose as Taken or Skipped. Adherence is tracked automatically.</li>
+          <li>If a dose is missed past the escalation window, caretakers on Family Pro receive an alert.</li>
+          <li>Weekly adherence summaries are generated and can be shared with clinicians.</li>
+        </ol>
+
+        <h2 className="mt-10 text-xl font-semibold text-slate-900">Feature status</h2>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="border-b border-slate-200 text-left">
+                <th className="py-2 pr-4 font-semibold text-slate-900">Capability</th>
+                <th className="py-2 pr-4 font-semibold text-slate-900">Status</th>
+                <th className="py-2 font-semibold text-slate-900">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              {STATUS.map((s) => (
+                <tr key={s.feature} className="border-b border-slate-100">
+                  <td className="py-2 pr-4 text-slate-700">{s.feature}</td>
+                  <td className="py-2 pr-4 font-medium text-emerald-700">{s.status}</td>
+                  <td className="py-2 text-slate-500">{s.note}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="mt-10 text-xl font-semibold text-slate-900">Plans & limits</h2>
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-slate-700">
+          <li><strong>Free:</strong> Up to 10 medications, 1 member profile, smart reminders, adherence tracking.</li>
+          <li><strong>Plus ($19.99/mo or $119/yr):</strong> Unlimited medications, 1 member profile, unlimited AI chat, drug interaction checks, weekly AI insights.</li>
+          <li><strong>Family Pro ($39.99/mo or $249/yr):</strong> Everything in Plus for up to 4 members, caretaker dashboard, missed-dose escalation, family adherence leaderboard.</li>
+        </ul>
+
+        <h2 className="mt-10 text-xl font-semibold text-slate-900">Privacy & security</h2>
+        <p className="mt-4 leading-relaxed text-slate-600">
+          Medication data is treated as sensitive consumer health data. It is encrypted in transit (TLS 1.3)
+          and at rest (AES-256-GCM). Medication names, doses, and schedules are never shared with third parties
+          for advertising. You can export or delete your medication data at any time from your account.
+        </p>
+        <p className="mt-3 leading-relaxed text-slate-600">
+          <strong>Not a medical device:</strong> Kynthai reminders are organizational tools. They do not
+          diagnose, treat, or replace professional medical advice. Always follow your prescriber's instructions.
+        </p>
+
+        <div className="mt-10 flex flex-wrap gap-3">
+          <Link href="/login" className="rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-700">
+            Get started free
+          </Link>
+          <Link href="/pricing" className="rounded-full border border-emerald-200 px-5 py-2.5 text-sm font-semibold text-emerald-800 hover:bg-emerald-50">
+            View pricing
+          </Link>
+        </div>
+      </main>
+    </>
+  )
+}

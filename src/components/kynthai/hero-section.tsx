@@ -138,7 +138,7 @@ export function HeroSection({ onGetStarted }: HeroSectionProps) {
             <p className="mt-2 max-w-xl text-pretty text-sm leading-relaxed text-foreground/75 sm:mt-3 sm:text-base lg:text-lg">
               Missed doses, confusing labels, scheduling headaches — Kynthai brings smart reminders,
               AI-guided medication information, doctor consultations, and lab tests together in one calm,
-              connected experience. Built for families everywhere, with privacy-first safeguards.
+              connected experience. Built for US households coordinating care for 1–4 members, with privacy-first safeguards.
             </p>
             <p className="mt-2 max-w-xl text-xs leading-relaxed text-muted-foreground sm:text-[13px]">
               Kynthai is a health management tool — not a doctor, hospital, or emergency service.

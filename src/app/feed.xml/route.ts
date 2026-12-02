@@ -148,6 +148,54 @@ const FEED_ITEMS = [
     category: 'About',
   },
   {
+    title: 'Kynthai Medication Reminders — Feature Page',
+    link: `${BASE_URL}/features/medication-reminders`,
+    description:
+      'How Kynthai medication reminders work: scheduling, alerts, adherence tracking, caretaker escalation, and plan limits.',
+    pubDate: '2026-12-02T00:00:00Z',
+    category: 'Features',
+  },
+  {
+    title: 'Kynthai Caregiver Alerts — Feature Page',
+    link: `${BASE_URL}/features/caregiver-alerts`,
+    description:
+      'How Kynthai caregiver alerts work: missed-dose escalation, family dashboard, SOS alerts, and plan limits.',
+    pubDate: '2026-12-02T00:00:00Z',
+    category: 'Features',
+  },
+  {
+    title: 'Kynthai Prescription Scanning — Feature Page',
+    link: `${BASE_URL}/features/prescription-scanning`,
+    description:
+      'How Kynthai prescription scanning works: camera-based medication entry, AI extraction, accuracy limits, and plan limits.',
+    pubDate: '2026-12-02T00:00:00Z',
+    category: 'Features',
+  },
+  {
+    title: 'Kynthai Drug Interaction Checker — Feature Page',
+    link: `${BASE_URL}/features/drug-interactions`,
+    description:
+      'How Kynthai drug interaction checking works, its limitations, and plan limits.',
+    pubDate: '2026-12-02T00:00:00Z',
+    category: 'Features',
+  },
+  {
+    title: 'Kynthai Doctor Consultations — Feature Page',
+    link: `${BASE_URL}/features/doctor-consultations`,
+    description:
+      'How Kynthai doctor consultations work: verification, booking, video visits, digital prescriptions, and plan limits.',
+    pubDate: '2026-12-02T00:00:00Z',
+    category: 'Features',
+  },
+  {
+    title: 'Kynthai Lab Test Booking — Feature Page',
+    link: `${BASE_URL}/features/lab-booking`,
+    description:
+      'How Kynthai lab test booking works: at-home sample collection, result tracking, and plan limits.',
+    pubDate: '2026-12-02T00:00:00Z',
+    category: 'Features',
+  },
+  {
     title: 'Glossary of Health Terms',
     link: `${BASE_URL}/glossary`,
     description:

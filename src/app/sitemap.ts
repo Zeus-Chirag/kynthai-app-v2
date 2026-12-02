@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/vs/pill-reminder`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/what-is-kynthai`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/features`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${base}/features/medication-reminders`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/features/caregiver-alerts`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/features/prescription-scanning`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/features/drug-interactions`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/features/doctor-consultations`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/features/lab-booking`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/faq`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
 
