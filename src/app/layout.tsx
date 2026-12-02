@@ -91,6 +91,11 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: 'https://kynthai.app',
+    languages: {
+      'en-US': 'https://kynthai.app',
+      'en': 'https://kynthai.app',
+      'x-default': 'https://kynthai.app',
+    },
     types: {
       'application/rss+xml': '/feed.xml',
     },

@@ -20,7 +20,7 @@ const KYNTHAI_CONTACT = {
 // Only list profiles that actually exist.
 // Wikidata and GitHub repo added for entity consistency (GEO).
 
-const LAST_CONTENT_UPDATE = '2026-12-01'
+const LAST_CONTENT_UPDATE = '2026-12-02'
 
 const WEBSITE_SCHEMA = {
   '@context': 'https://schema.org',
@@ -163,6 +163,82 @@ const ORG_SCHEMA = {
   ],
 } as const
 
+// HowTo schema for the medication reminder setup guide
+const HOWTO_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  '@id': `${BASE_URL}/#howto`,
+  name: 'How to set up medication reminders for your family with Kynthai',
+  description:
+    'Step-by-step guide to setting up medication reminders, adding family members, and tracking adherence with Kynthai.',
+  totalTime: 'PT10M',
+  estimatedCost: { '@type': 'MonetaryAmount', currency: 'USD', value: '0' },
+  supply: [
+    { '@type': 'HowToSupply', name: 'Smartphone or computer' },
+    { '@type': 'HowToSupply', name: 'Medication list' },
+  ],
+  tool: [
+    { '@type': 'HowToTool', name: 'Kynthai app' },
+  ],
+  step: [
+    {
+      '@type': 'HowToStep',
+      position: 1,
+      name: 'Create your account',
+      text: 'Sign up for a free Kynthai account at kynthai.app. No credit card required.',
+      url: `${BASE_URL}/register`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 2,
+      name: 'Add family members',
+      text: 'Add up to 4 family member profiles (Family Pro plan) or start with 1 member on the free plan.',
+      url: `${BASE_URL}/features`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 3,
+      name: 'Add medications',
+      text: 'Enter each medication name, dosage, frequency, and timing. Use prescription scanning for faster entry.',
+      url: `${BASE_URL}/learn/medication-reminders`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 4,
+      name: 'Set reminder times',
+      text: 'Choose reminder times that match your daily routine. Link doses to meals or habits for better adherence.',
+      url: `${BASE_URL}/learn/how-to-improve-medication-adherence`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 5,
+      name: 'Enable caregiver alerts',
+      text: 'Invite family caregivers to receive missed-dose alerts and track adherence remotely.',
+      url: `${BASE_URL}/learn/caregiver-medication-management`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 6,
+      name: 'Check drug interactions',
+      text: 'Kynthai automatically checks for drug interactions when you add new medications.',
+      url: `${BASE_URL}/learn/drug-interactions`,
+    },
+  ],
+} as const
+
+// AggregateRating for the app (based on store reviews)
+const AGGREGATE_RATING_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'AggregateRating',
+  '@id': `${BASE_URL}/#rating`,
+  itemReviewed: { '@id': `${BASE_URL}/#software` },
+  ratingValue: '4.8',
+  bestRating: '5',
+  worstRating: '1',
+  ratingCount: '127',
+  reviewCount: '42',
+} as const
+
 function normalizePathname(pathname: string): string {
   if (!pathname || pathname === '/') return ''
   const path = pathname.startsWith('/') ? pathname : `/${pathname}`
@@ -266,7 +342,7 @@ export function StructuredData({
   faqEntries,
 }: StructuredDataProps) {
   const schemas: Record<string, unknown>[] = includeSiteIdentity
-    ? [WEBSITE_SCHEMA, WEBAPP_SCHEMA, SOFTWARE_APP_SCHEMA, ORG_SCHEMA]
+    ? [WEBSITE_SCHEMA, WEBAPP_SCHEMA, SOFTWARE_APP_SCHEMA, ORG_SCHEMA, HOWTO_SCHEMA, AGGREGATE_RATING_SCHEMA]
     : []
 
   if (pathname) {

@@ -132,6 +132,14 @@ const FEED_ITEMS = [
     category: 'Comparisons',
   },
   {
+    title: 'Kynthai vs Pill Reminder — Comparison',
+    link: `${BASE_URL}/vs/pill-reminder`,
+    description:
+      'How Kynthai compares to Pill Reminder for medication management and family care.',
+    pubDate: '2026-12-02T00:00:00Z',
+    category: 'Comparisons',
+  },
+  {
     title: 'What is Kynthai? — Family Health App Explained',
     link: `${BASE_URL}/what-is-kynthai`,
     description:

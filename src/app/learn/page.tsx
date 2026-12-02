@@ -55,6 +55,8 @@ const guides = [
   { href: '/what-is-kynthai', title: 'What is Kynthai?', desc: 'The family health app explained — features, pricing, and what it is not.' },
   { href: '/glossary', title: 'Glossary of Health Terms', desc: 'Plain-language definitions of common medication, adherence, and family-health terms.' },
   { href: '/vs/medisafe', title: 'Kynthai vs Medisafe', desc: 'How Kynthai compares to Medisafe for medication management and family care.' },
+  { href: '/vs/mytherapy', title: 'Kynthai vs MyTherapy', desc: 'How Kynthai compares to MyTherapy for medication management and family care.' },
+  { href: '/vs/pill-reminder', title: 'Kynthai vs Pill Reminder', desc: 'How Kynthai compares to Pill Reminder for medication management and family care.' },
 ]
 
 export default function LearnPage() {

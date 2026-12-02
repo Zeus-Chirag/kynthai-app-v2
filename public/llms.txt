@@ -80,6 +80,8 @@ Kynthai is a privacy-first family health app (medication reminders, AI health to
 - https://kynthai.app/what-is-kynthai — What is Kynthai: the family health app explained
 - https://kynthai.app/glossary — Glossary of health and medication terms
 - https://kynthai.app/vs/medisafe — Kynthai vs Medisafe comparison
+- https://kynthai.app/vs/mytherapy — Kynthai vs MyTherapy comparison
+- https://kynthai.app/vs/pill-reminder — Kynthai vs Pill Reminder comparison
 - https://kynthai.app/search — Search Kynthai content
 
 ## Learn (Educational Content)

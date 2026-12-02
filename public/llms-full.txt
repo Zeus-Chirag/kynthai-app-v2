@@ -68,6 +68,10 @@ There is no country-level block on the web app: it runs in a browser wherever th
 ## Comparison page
 `/vs/medisafe` (last verified 2026-12-01) compares Kynthai with Medisafe. Verdict: Medisafe suits one person managing their own medicines; Kynthai suits an adult child coordinating care for up to four family members. Medisafe has a longer track record, native iOS and Android apps, and caregiver alerts via Medfriend. Kynthai adds a multi-profile caretaker dashboard with missed-dose escalation, clinician video consults and lab bookings in the same account. Kynthai is not affiliated with Medisafe.
 
+`/vs/mytherapy` compares Kynthai with MyTherapy. Verdict: MyTherapy focuses on individual medication tracking with a simpler interface; Kynthai is built for families managing health across multiple members with drug interaction checking, doctor consultations, and lab bookings. Kynthai is not affiliated with MyTherapy.
+
+`/vs/pill-reminder` compares Kynthai with Pill Reminder. Verdict: Pill Reminder focuses on simple individual medication tracking; Kynthai offers family multi-member support, drug interaction checking, doctor consultations, and lab bookings. Kynthai is not affiliated with Pill Reminder.
+
 ## Published figures with sources
 - 49.9% of people in the United States used at least one prescription drug in the past 30 days; 24.7% used three or more (CDC/NCHS, NHANES 2017-March 2020, page last reviewed 10 January 2025, https://www.cdc.gov/nchs/fastats/drug-use-therapeutic.htm).
 - 71.9% of physician office visits involved drug therapy, with 1.0 billion drugs provided or prescribed (CDC/NCHS, NAMCS 2019 national summary tables).
