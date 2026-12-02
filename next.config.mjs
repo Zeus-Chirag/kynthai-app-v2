@@ -69,6 +69,11 @@ const nextConfig = {
       { source: '/app', destination: '/download', permanent: false },
       { source: '/get-app', destination: '/download', permanent: false },
       { source: '/android', destination: '/download', permanent: false },
+      // SEO: fix 404 URLs reported by Google Search Console
+      { source: '/privacy/history', destination: '/privacy', permanent: true },
+      { source: '/downloads/kynthai-android.apk', destination: '/download', permanent: false },
+      { source: '/$', destination: '/', permanent: true },
+      { source: '/&', destination: '/', permanent: true },
     ]
   },
 

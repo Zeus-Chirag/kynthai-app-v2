@@ -30,11 +30,11 @@ const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://kynthai.app';
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Kynthai — Your family's health, connected.",
+    default: "Kynthai — Medication Reminder App for Families | Pill & Medicine Tracker",
     template: '%s | Kynthai',
   },
   description:
-    'AI-powered medicine reminders, doctor consults, lab tests & family health management — families around the world. Free to start. Privacy-first.',
+    'AI-powered medication reminder app for families — smart pill reminders, doctor consults, lab tests & family health management. Free to start. Privacy-first.',
   keywords: [
     'Kynthai',
     'family health management app',
@@ -60,9 +60,9 @@ export const metadata: Metadata = {
   authors: [{ name: 'Kynthai' }],
   manifest: '/manifest.json',
   openGraph: {
-    title: "Kynthai — Your family's health, connected.",
+    title: "Kynthai — Medication Reminder App for Families | Pill & Medicine Tracker",
     description:
-      "Smart reminders, doctor consultations, and lab tests—all in one place.",
+      "Smart medication reminders, doctor consultations, and lab tests—all in one place.",
     // Keep one canonical image so crawlers do not report duplicate OG tags.
     images: [{ url: '/og-image.png', width: 1200, height: 630, type: 'image/png' }],
     type: 'website',
@@ -71,11 +71,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@kynthai',
-    creator: '@kynthai',
-    title: "Kynthai — Your family's health, connected.",
+    title: "Kynthai — Medication Reminder App for Families | Pill & Medicine Tracker",
     description:
-      "Smart reminders, doctor consultations, and lab tests—all in one place. Privacy-first care for families managing care together.",
+      "Smart medication reminders, doctor consultations, and lab tests—all in one place. Privacy-first care for families managing care together.",
     images: ['/og-image.png'],
   },
   appleWebApp: {
@@ -119,6 +117,8 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning data-deploy-version={process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 7) || 'local'}>
       <head>
         <StructuredData />
+        {/* GEO: machine-readable site summary for generative engines */}
+        <link rel="llms-txt" href="/llms.txt" />
         {/* Instant first paint — prevents black/white flash on PWA cold start */}
         {/* The `prefers-color-scheme` fallbacks matter: next-themes strips the
             theme class and re-applies it a few frames later while it resolves

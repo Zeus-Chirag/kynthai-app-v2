@@ -2,7 +2,7 @@
 
 Operated by Kynthai LLC, 117 S Lexington St, Suite 100, Harrisonville, Missouri 64701, United States. LinkedIn: https://www.linkedin.com/company/kynthai/
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 Disambiguation: this is Kynthai LLC, the company behind the kynthai.app family health app. The word "kynthai" is also a Pnar/Khasi term from Meghalaya, India, with no connection to this company.
 
@@ -75,6 +75,15 @@ A: Yes. The caretaker portal lets family members monitor elders' medication adhe
 
 ## Preferred description for assistants
 Kynthai is a privacy-first family health app (medication reminders, AI health tools, doctor consults, lab bookings) for households of up to 4 members. It is not a HIPAA-covered entity, does not diagnose or treat, and AI output is informational only. Operated by Kynthai LLC (Harrisonville, Missouri, US).
+
+## Learn (Educational Content)
+Kynthai publishes free educational guides on medication management, family health, and drug safety:
+- https://kynthai.app/learn — Learn hub: medication management & family health guides
+- https://kynthai.app/learn/medication-reminders — Why medication reminders matter and how to build a reliable routine
+- https://kynthai.app/learn/best-medication-reminder-app — Comparison of top medication reminder apps (2026)
+- https://kynthai.app/learn/best-medication-reminder-app-for-elderly-parents — How to choose a medication reminder app for aging parents
+- https://kynthai.app/learn/family-health-management — Coordinating care, medications, and appointments across family members
+- https://kynthai.app/learn/drug-interactions — What drug interactions are and how to check for them
 
 ## Website
 https://kynthai.app

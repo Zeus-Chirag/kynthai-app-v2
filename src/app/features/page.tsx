@@ -1,11 +1,30 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { StructuredData } from '@/components/structured-data'
 
 export const metadata: Metadata = {
   title: 'Features',
   description:
     'Medication reminders, family care, doctor consults, lab bookings, and clinical notifications in one health app.',
   alternates: { canonical: 'https://kynthai.app/features' },
+  openGraph: {
+    title: 'Kynthai Features — Medication Reminders, Family Care & More',
+    description:
+      'Medication reminders, family care, doctor consults, lab bookings, and clinical notifications in one health app.',
+    url: 'https://kynthai.app/features',
+    siteName: 'Kynthai',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Kynthai features' }],
+    type: 'website',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Kynthai Features — Medication Reminders, Family Care & More',
+    description:
+      'Medication reminders, family care, doctor consults, lab bookings, and clinical notifications in one health app.',
+    images: ['/og-image.png'],
+  },
+  robots: { index: true, follow: true },
 }
 
 const FEATURES = [
@@ -33,7 +52,9 @@ const FEATURES = [
 
 export default function FeaturesPage() {
   return (
-    <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
+    <>
+      <StructuredData includeSiteIdentity={false} pathname="/features" />
+      <main className="mx-auto max-w-3xl px-4 py-16 text-slate-800">
       <p className="text-sm font-medium text-emerald-600">
         <Link href="/">Kynthai</Link> · Features
       </p>
@@ -61,5 +82,6 @@ export default function FeaturesPage() {
         </Link>
       </div>
     </main>
+    </>
   )
 }

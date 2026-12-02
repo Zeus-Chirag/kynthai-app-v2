@@ -37,6 +37,10 @@ export function LandingFooter() {
             <span className="mt-3 inline-flex min-h-11 min-w-11 items-center gap-1.5 py-2 -my-2 text-xs font-medium text-emerald-600 transition-colors hover:text-emerald-700">
               <Mail className="h-3.5 w-3.5" />
               <ContactEmail address="privacy@kynthai.app" />
+            <span className="mt-3 inline-flex min-h-11 min-w-11 items-center gap-1.5 py-2 -my-2 text-xs font-medium text-emerald-600 transition-colors hover:text-emerald-700">
+              <span className="h-3.5 w-3.5">📱</span>
+              <a href="https://wa.me/916356190742" className="text-emerald-600 hover:text-emerald-700">+91 6356190742</a>
+            </span>
             </span>
             {/* Social icons */}
             <div className="mt-4 flex items-center gap-3">
@@ -52,7 +56,10 @@ export function LandingFooter() {
                   <s.icon className="h-4 w-4" />
                 </a>
               ))}
-            </div>
+            
+              <a href="https://www.appgeolist.com" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border text-muted-foreground transition-colors hover:text-foreground hover:border-foreground/20" aria-label="AppGeoList">
+                <img src="https://www.appgeolist.com/assets/badge-light.svg" alt="Listed on AppGeoList" width="24" height="24" />
+              </a></div>
           </div>
 
           {/* Product */}

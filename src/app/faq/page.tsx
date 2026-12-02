@@ -9,6 +9,22 @@ export const metadata: Metadata = {
   title: 'FAQ',
   description: 'Common questions about Kynthai medication reminders, notifications, Android app, and accounts.',
   alternates: { canonical: 'https://kynthai.app/faq' },
+  openGraph: {
+    title: 'Kynthai FAQ — Medication Reminders, Android App & Accounts',
+    description: 'Common questions about Kynthai medication reminders, notifications, Android app, and accounts.',
+    url: 'https://kynthai.app/faq',
+    siteName: 'Kynthai',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Kynthai FAQ' }],
+    type: 'website',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Kynthai FAQ — Medication Reminders, Android App & Accounts',
+    description: 'Common questions about Kynthai medication reminders, notifications, Android app, and accounts.',
+    images: ['/og-image.png'],
+  },
+  robots: { index: true, follow: true },
 }
 
 export default function FaqPage() {

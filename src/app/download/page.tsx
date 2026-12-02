@@ -3,12 +3,31 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Download, Bell, Shield, Battery } from 'lucide-react'
 import { KynthaiBrand } from '@/components/kynthai/logo'
+import { StructuredData } from '@/components/structured-data'
 
 export const metadata: Metadata = {
   title: 'Download Kynthai for Android',
   description:
     'Kynthai runs in the browser today. The Android build is in progress; add Kynthai to your Home Screen for dose alerts in the meantime.',
   alternates: { canonical: 'https://kynthai.app/download' },
+  openGraph: {
+    title: 'Download Kynthai for Android',
+    description:
+      'Current production Android APK — reliable medication reminders and notifications when the app is closed.',
+    url: 'https://kynthai.app/download',
+    siteName: 'Kynthai',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Download Kynthai' }],
+    type: 'website',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Download Kynthai for Android',
+    description:
+      'Current production Android APK — reliable medication reminders and notifications when the app is closed.',
+    images: ['/og-image.png'],
+  },
+  robots: { index: true, follow: true },
 }
 
 // The Android binary is hosted externally (GitHub Release, R2/S3) and wired in
@@ -19,7 +38,9 @@ const HAS_APK = APK.length > 0
 
 export default function DownloadPage() {
   return (
-    <main className="min-h-screen bg-[#f9fdfb] text-slate-900">
+    <>
+      <StructuredData includeSiteIdentity={false} pathname="/download" />
+      <main className="min-h-screen bg-[#f9fdfb] text-slate-900">
       <div className="mx-auto max-w-lg px-5 py-10 space-y-8">
         <div className="flex justify-center">
           <Link href="/" className="inline-flex items-center gap-2" aria-label="Kynthai home">
@@ -138,5 +159,6 @@ export default function DownloadPage() {
         </div>
       </div>
     </main>
+    </>
   )
 }
