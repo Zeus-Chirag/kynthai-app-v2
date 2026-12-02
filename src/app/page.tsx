@@ -6,7 +6,7 @@ import { LandingRoute } from './landing-route'
 // Keep the public landing route fresh without making every request dynamic.
 // Authenticated portals and all health-data APIs remain uncached elsewhere.
 export const metadata: Metadata = {
-  title: 'Kynthai — Family Health Management, Medication Reminders & Doctor Consults',
+  title: 'Kynthai — Family Health Management, Medication Reminders & Doctor Consults (2026)',
   description:
     'Kynthai is a privacy-first family health management app: smart medication reminders, doctor consultations, lab test booking, and AI-guided health information — all in one connected experience. Free to start.',
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: 'https://kynthai.app',
   },
   openGraph: {
-    title: 'Kynthai — Your family\'s health, connected.',
+    title: 'Kynthai — Your family\'s health, connected. (2026)',
     description:
       'Smart medication reminders, doctor consultations, and lab tests — all in one privacy-first app for families.',
     url: 'https://kynthai.app',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Kynthai — Your family\'s health, connected.',
+    title: 'Kynthai — Your family\'s health, connected. (2026)',
     description:
       'Smart medication reminders, doctor consultations, and lab tests — all in one privacy-first app for families.',
     images: ['/og-image.png'],
@@ -57,16 +57,4 @@ export const revalidate = 60
 /**
  * Root page.
  *
- * Renders the real landing on the server: the same tree the client hydrates,
- * so there is no SEO-fallback → interactive swap after load. `LandingRoute` is
- * a client component (it needs the router and the app store), but it is still
- * server-rendered, which is what keeps the first paint stable.
- */
-export default function RootPage() {
-  return (
-    <>
-      <StructuredData includeSiteIdentity={false} pathname="/" faqEntries={HOME_FAQS} />
-      <LandingRoute />
-    </>
-  )
-}
+ * Renders the real landing on the se
