@@ -61,6 +61,27 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: amazon-kendra
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: PanguBot
+Allow: /
+
 Sitemap: https://kynthai.app/sitemap.xml
 
 # LLM / AI context files (GEO)
