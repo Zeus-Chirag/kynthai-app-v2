@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Refund & Cancellation Policy — Kynthai',
+  title: { absolute: 'Refund & Cancellation Policy — Kynthai' },
   description:
     'How refunds and cancellations work for Kynthai subscriptions, doctor consultations and lab orders.',
   alternates: { canonical: 'https://kynthai.app/refund-cancellation' },
