@@ -45,6 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/learn/pill-organizer-vs-medication-app`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn/family-health-tracking`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn/state-of-medication-adherence`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${base}/learn/when-a-parent-refuses-medication`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${base}/learn/sharing-medication-care-with-siblings`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/press`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/resources`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/link-to-us`, lastModified: now, changeFrequency: 'monthly', priority: 0.5 },
