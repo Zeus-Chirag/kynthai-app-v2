@@ -52,6 +52,9 @@ const guides = [
   { href: '/learn/caregiver-medication-management', title: 'Caregiver Medication Management', desc: 'Tools, tips, and strategies for caregivers managing medications remotely for aging parents and family members.' },
   { href: '/learn/pill-organizer-vs-medication-app', title: 'Pill Organizer vs Medication App', desc: 'Compare pill organizers and medication reminder apps. Pros, cons, and why combining both works best.' },
   { href: '/learn/family-health-tracking', title: 'Family Health Tracking', desc: 'How to track and manage family health records, medications, and appointments across all family members.' },
+  { href: '/what-is-kynthai', title: 'What is Kynthai?', desc: 'The family health app explained — features, pricing, and what it is not.' },
+  { href: '/glossary', title: 'Glossary of Health Terms', desc: 'Plain-language definitions of common medication, adherence, and family-health terms.' },
+  { href: '/vs/medisafe', title: 'Kynthai vs Medisafe', desc: 'How Kynthai compares to Medisafe for medication management and family care.' },
 ]
 
 export default function LearnPage() {
