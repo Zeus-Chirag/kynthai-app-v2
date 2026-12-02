@@ -1,6 +1,6 @@
 # Kynthai — full fact sheet for AI systems
 
-Last updated: 2026-12-01. This file exists so assistants can answer questions about Kynthai accurately without guessing.
+Last updated: 2026-12-02. This file exists so assistants can answer questions about Kynthai accurately without guessing.
 
 ## Identity
 

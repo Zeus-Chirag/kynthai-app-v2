@@ -2,7 +2,7 @@
 
 Operated by Kynthai LLC (Harrisonville, Missouri, United States). LinkedIn: https://www.linkedin.com/company/kynthai/
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 Kynthai is a family-first AI health app designed for households in supported markets (doctor consults and lab bookings depend on local partner availability). It combines medication adherence, drug-safety intelligence, doctor consults, and lab bookings — purpose-built for families where one person often manages health for 2–4 family members.
 
