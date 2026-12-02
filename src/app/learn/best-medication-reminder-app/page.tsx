@@ -83,7 +83,7 @@ const ROWS = [
 export default function Page() {
   return (
     <main className="mx-auto max-w-3xl px-5 py-12 text-slate-800">
-      <StructuredData includeSiteIdentity={false} pathname="/learn/best-medication-reminder-app" faqEntries={FAQ} />
+      <StructuredData includeSiteIdentity={false} pathname="/learn/best-medication-reminder-app" pageType="Article" faqEntries={FAQ} />
       <p className="text-xs uppercase tracking-wide text-emerald-700">Buying guide</p>
       <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">Best medication reminder app (2026)</h1>
       <p className="mt-2 text-xs text-slate-500">Last updated 2 December 2026. Vendor pages checked the same day.</p>

@@ -215,6 +215,12 @@ function webPageSchema(pathname: string, pageType: PageType = 'WebPage') {
     isPartOf: { '@id': `${BASE_URL}/#website` },
     datePublished: '2025-01-01',
     dateModified: LAST_CONTENT_UPDATE,
+    ...(pageType === 'Article'
+      ? {
+          author: { '@type': 'Organization', name: 'Kynthai', url: BASE_URL },
+          publisher: { '@id': `${BASE_URL}/#organization` },
+        }
+      : {}),
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', '[data-speakable]'],
