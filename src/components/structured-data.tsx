@@ -32,7 +32,7 @@ const WEBAPP_SCHEMA = {
   name: 'Kynthai',
   alternateName: 'Kynthai Health',
   description:
-    "Your family's connected health companion for smart reminders, doctor consultations, lab tests, and family care.",
+    "Your family's connected health companion — medication reminder app with smart reminders, doctor consultations, lab tests, and family care.",
   url: BASE_URL,
   applicationCategory: 'HealthApplication',
   operatingSystem: 'iOS, Android, Web',
@@ -70,7 +70,7 @@ const SOFTWARE_APP_SCHEMA = {
   operatingSystem: 'iOS, Android, Web',
   softwareVersion: '2.0.0',
   description:
-    "Privacy-first family health app with smart medication reminders, doctor consultations, lab test booking, and AI-guided health information.",
+    "Kynthai is a medication reminder app — privacy-first family health app with smart medication reminders, doctor consultations, lab test booking, and AI-guided health information.",
   url: BASE_URL,
   downloadUrl: `${BASE_URL}/download`,
   offers: {
@@ -100,7 +100,7 @@ const ORG_SCHEMA = {
   name: 'Kynthai',
   legalName: 'Kynthai LLC',
   description:
-    'Kynthai connects patients, families, doctors, and labs in one privacy-first care experience across supported markets.',
+    'Kynthai is a medication reminder app that connects patients, families, doctors, and labs in one privacy-first care experience across supported markets.',
   url: BASE_URL,
   logo: `${BASE_URL}/icon-512.png`,
   address: {
@@ -184,7 +184,7 @@ function breadcrumbSchema(pathname: string) {
 }
 
 const WEBPAGE_TITLES: Record<string, string> = {
-  '/': "Kynthai — Your family's health, connected.",
+  '/': "Kynthai — Medication Reminder App for Families | Pill & Medicine Tracker",
   '/about': 'About Kynthai',
   '/features': 'Kynthai features',
   '/pricing': 'Kynthai pricing',
@@ -195,7 +195,7 @@ const WEBPAGE_TITLES: Record<string, string> = {
 }
 
 const WEBPAGE_DESCRIPTIONS: Record<string, string> = {
-  '/': 'Smart reminders, doctor consultations, and lab tests—all in one place.',
+  '/': 'AI-powered medication reminder app for families — smart pill reminders, doctor consults, lab tests & family health management. Free to start.',
   '/about':
     'Kynthai is a health companion for patients, families, doctors, and labs — medication reminders, care coordination, and clear clinical alerts.',
   '/features':
