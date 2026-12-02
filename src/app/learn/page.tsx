@@ -7,17 +7,21 @@ const FAQS = [
   { q: 'Is Kynthai free?', a: 'Yes. The Free tier includes 1 member profile, up to 10 medications, 3 AI chats per day, all smart reminders, and drug interaction checks. No credit card required.' },
   { q: 'Does Kynthai check drug interactions?', a: 'Yes. Kynthai includes built-in drug interaction checking that flags potential interactions when you add new medications.' },
   { q: 'Can Kynthai help manage medications for elderly parents?', a: 'Yes. Kynthai provides caregiver alerts, family sharing, large-text interfaces, and remote monitoring for aging parents.' },
+  { q: 'How can I improve medication adherence?', a: 'Use smart medication reminders, link doses to daily habits, involve family caregivers, track adherence weekly, and use a medication app with caregiver alerts like Kynthai.' },
+  { q: 'What is a drug interaction checker?', a: 'A drug interaction checker is a tool that analyzes your medication list and flags potential interactions between drugs, supplements, and food.' },
+  { q: 'How do I manage medications for my family?', a: 'Use a family medication management app like Kynthai that supports multiple member profiles, shared medication lists, caregiver alerts, and adherence tracking.' },
+  { q: 'Is there a free medication reminder app with caregiver alerts?', a: 'Yes. Kynthai offers a free tier with smart medication reminders, caregiver alerts, drug interaction checking, and adherence tracking. No credit card required.' },
 ]
 
 export const metadata: Metadata = {
   title: 'Learn — Medication Reminders, Health Management & More',
   description:
-    'Learn about medication reminders, family health management, drug interactions, and how to choose the best medication reminder app for your family.',
+    'Learn about medication reminders, family health management, drug interactions, medication adherence, caregiver tools, and how to choose the best medication reminder app for your family.',
   alternates: { canonical: 'https://kynthai.app/learn' },
   openGraph: {
     title: 'Kynthai Learn — Medication Reminders & Family Health',
     description:
-      'Guides and resources on medication reminders, drug interactions, family health management, and choosing the right medication reminder app.',
+      'Guides and resources on medication reminders, drug interactions, family health management, medication adherence, and choosing the right medication reminder app.',
     url: 'https://kynthai.app/learn',
     siteName: 'Kynthai',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Kynthai Learn' }],
@@ -34,6 +38,22 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 }
 
+const guides = [
+  { href: '/learn/medication-reminders', title: 'Medication Reminders', desc: 'Why medication reminders matter, how they improve adherence, and tips for building a reliable reminder routine for your family.' },
+  { href: '/learn/best-medication-reminder-app', title: 'Best Medication Reminder App', desc: 'A comparison of top medication reminder apps — features, pricing, and which one fits your family needs.' },
+  { href: '/learn/best-medication-reminder-app-for-elderly-parents', title: 'Best Medication Reminder App for Elderly Parents', desc: 'How to choose a medication reminder app that works for aging parents — large text, simple interface, caregiver alerts.' },
+  { href: '/learn/family-health-management', title: 'Family Health Management', desc: 'Strategies for coordinating medications, appointments, and care across family members using digital tools.' },
+  { href: '/learn/drug-interactions', title: 'Drug Interactions', desc: 'What drug interactions are, how to check for them, and why tracking all medications in one place matters.' },
+  { href: '/learn/how-to-improve-medication-adherence', title: 'How to Improve Medication Adherence', desc: 'Proven strategies to improve medication adherence, reduce missed doses, and build reliable medication routines.' },
+  { href: '/learn/drug-interaction-checker', title: 'Drug Interaction Checker', desc: 'How to check for drug interactions, common dangerous combinations, food-drug interactions, and prevention tips.' },
+  { href: '/learn/family-medication-management', title: 'Family Medication Management', desc: 'Track, organize, and coordinate medications for your entire family with digital tools and caregiver coordination.' },
+  { href: '/learn/medication-safety-for-seniors', title: 'Medication Safety for Seniors', desc: 'Essential medication safety tips for elderly patients, drug interactions, polypharmacy, and caregiver tools.' },
+  { href: '/learn/free-medication-reminder-app', title: 'Free Medication Reminder App', desc: 'Best free medication reminder app with caregiver alerts, family sharing, and drug interaction checking. No credit card required.' },
+  { href: '/learn/caregiver-medication-management', title: 'Caregiver Medication Management', desc: 'Tools, tips, and strategies for caregivers managing medications remotely for aging parents and family members.' },
+  { href: '/learn/pill-organizer-vs-medication-app', title: 'Pill Organizer vs Medication App', desc: 'Compare pill organizers and medication reminder apps. Pros, cons, and why combining both works best.' },
+  { href: '/learn/family-health-tracking', title: 'Family Health Tracking', desc: 'How to track and manage family health records, medications, and appointments across all family members.' },
+]
+
 export default function LearnPage() {
   return (
     <>
@@ -42,7 +62,7 @@ export default function LearnPage() {
         <p className="text-sm font-medium text-emerald-600">
           <Link href="/">Kynthai</Link> · Learn
         </p>
-                <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">
+        <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900">
           Learn about medication management &amp; family health
         </h1>
 
@@ -60,62 +80,16 @@ export default function LearnPage() {
         </p>
 
         <div className="mt-10 space-y-6">
-          <Link
-            href="/learn/medication-reminders"
-            className="block rounded-xl border border-slate-200 p-6 hover:border-emerald-300 hover:shadow-sm transition"
-          >
-            <h2 className="text-xl font-semibold text-slate-900">Medication Reminders</h2>
-            <p className="mt-2 text-slate-600">
-              Why medication reminders matter, how they improve adherence, and tips for building a
-              reliable reminder routine for your family.
-            </p>
-          </Link>
-
-          <Link
-            href="/learn/best-medication-reminder-app"
-            className="block rounded-xl border border-slate-200 p-6 hover:border-emerald-300 hover:shadow-sm transition"
-          >
-            <h2 className="text-xl font-semibold text-slate-900">Best Medication Reminder App</h2>
-            <p className="mt-2 text-slate-600">
-              A comparison of top medication reminder apps — features, pricing, and which one fits
-              your family's needs.
-            </p>
-          </Link>
-
-          <Link
-            href="/learn/best-medication-reminder-app-for-elderly-parents"
-            className="block rounded-xl border border-slate-200 p-6 hover:border-emerald-300 hover:shadow-sm transition"
-          >
-            <h2 className="text-xl font-semibold text-slate-900">
-              Best Medication Reminder App for Elderly Parents
-            </h2>
-            <p className="mt-2 text-slate-600">
-              How to choose a medication reminder app that works for aging parents — large text, simple
-              interface, caregiver alerts, and more.
-            </p>
-          </Link>
-
-          <Link
-            href="/learn/family-health-management"
-            className="block rounded-xl border border-slate-200 p-6 hover:border-emerald-300 hover:shadow-sm transition"
-          >
-            <h2 className="text-xl font-semibold text-slate-900">Family Health Management</h2>
-            <p className="mt-2 text-slate-600">
-              Strategies for coordinating medications, appointments, and care across family members
-              using digital tools.
-            </p>
-          </Link>
-
-          <Link
-            href="/learn/drug-interactions"
-            className="block rounded-xl border border-slate-200 p-6 hover:border-emerald-300 hover:shadow-sm transition"
-          >
-            <h2 className="text-xl font-semibold text-slate-900">Drug Interactions</h2>
-            <p className="mt-2 text-slate-600">
-              What drug interactions are, how to check for them, and why tracking all medications in
-              one place matters.
-            </p>
-          </Link>
+          {guides.map((guide) => (
+            <Link
+              key={guide.href}
+              href={guide.href}
+              className="block rounded-xl border border-slate-200 p-6 hover:border-emerald-300 hover:shadow-sm transition"
+            >
+              <h2 className="text-xl font-semibold text-slate-900">{guide.title}</h2>
+              <p className="mt-2 text-slate-600">{guide.desc}</p>
+            </Link>
+          ))}
         </div>
 
         <div className="mt-10 rounded-lg border border-slate-200 bg-slate-50 p-5 text-sm text-slate-600">

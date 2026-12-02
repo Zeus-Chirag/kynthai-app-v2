@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/cookies`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${base}/accessibility`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${base}/medical-disclaimer`, lastModified: now, changeFrequency: 'monthly', priority: 0.3 },
-    
+
     { url: `${base}/refund-cancellation`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${base}/privacy-practices`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${base}/patient-rights`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
@@ -33,6 +33,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/learn/best-medication-reminder-app-for-elderly-parents`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn/family-health-management`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/learn/drug-interactions`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/how-to-improve-medication-adherence`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/drug-interaction-checker`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/family-medication-management`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/medication-safety-for-seniors`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/free-medication-reminder-app`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/caregiver-medication-management`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/pill-organizer-vs-medication-app`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${base}/learn/family-health-tracking`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
   ]
 
   return pages
