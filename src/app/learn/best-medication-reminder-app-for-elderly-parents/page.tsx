@@ -45,6 +45,14 @@ export default function BestAppForElderlyParentsPage() {
           Best Medication Reminder App for Elderly Parents
         </h1>
 
+        <div className="mt-3 flex flex-wrap items-center gap-3 text-sm text-slate-500">
+          <span>By <strong className="text-slate-700">Chirag Koshti</strong>, Founder of Kynthai</span>
+          <span>·</span>
+          <span>Last updated: December 2, 2026</span>
+          <span>·</span>
+          <span>Reviewed for medical accuracy</span>
+        </div>
+
         <p className="mt-4 text-lg leading-relaxed text-slate-600">
           Managing medications for aging parents is one of the most stressful responsibilities for
           adult children. The right medication reminder app can reduce missed doses, prevent dangerous
@@ -149,6 +157,23 @@ export default function BestAppForElderlyParentsPage() {
               View pricing
             </Link>
           </div>
+        </div>
+
+        <div className="mt-10 rounded-lg border border-slate-200 bg-slate-50 p-5 text-sm text-slate-600">
+          <p className="font-semibold text-slate-700">Sources &amp; References</p>
+          <ul className="mt-2 list-disc pl-5 space-y-1">
+            <li>
+              National Institute on Aging — <a href="https://www.nia.nih.gov/health/medicines-and-medication-management" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Medicines and Medication Management</a>
+            </li>
+            <li>
+              CDC — <a href="https://www.cdc.gov/medicationsafety/index.html" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Medication Safety</a>
+            </li>
+          </ul>
+          <p className="mt-3 text-xs text-slate-500">
+            <strong>Medical Disclaimer:</strong> This content is for informational purposes only and is not medical advice.
+            Always consult a licensed healthcare provider before making changes to your medication routine.
+            In an emergency, contact your local emergency services immediately.
+          </p>
         </div>
 
         <p className="mt-10 text-sm text-slate-500">

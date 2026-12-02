@@ -46,6 +46,14 @@ export default function MedicationRemindersPage() {
           Medication Reminders: Why They Matter and How to Build a Reliable Routine
         </h1>
 
+        <div className="mt-3 flex flex-wrap items-center gap-3 text-sm text-slate-500">
+          <span>By <strong className="text-slate-700">Chirag Koshti</strong>, Founder of Kynthai</span>
+          <span>·</span>
+          <span>Last updated: December 2, 2026</span>
+          <span>·</span>
+          <span>Reviewed for medical accuracy</span>
+        </div>
+
         <p className="mt-4 text-lg leading-relaxed text-slate-600">
           Medication reminders are one of the most effective tools for improving medication adherence.
           Whether you manage your own prescriptions or care for a family member, a consistent reminder
@@ -145,6 +153,26 @@ export default function MedicationRemindersPage() {
               View pricing
             </Link>
           </div>
+        </div>
+
+        <div className="mt-10 rounded-lg border border-slate-200 bg-slate-50 p-5 text-sm text-slate-600">
+          <p className="font-semibold text-slate-700">Sources &amp; References</p>
+          <ul className="mt-2 list-disc pl-5 space-y-1">
+            <li>
+              World Health Organization — <a href="https://www.who.int/news-room/fact-sheets/detail/adherence-to-long-term-therapies-evidence-for-action" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Adherence to Long-Term Therapies</a>
+            </li>
+            <li>
+              CDC — <a href="https://www.cdc.gov/medicationsafety/index.html" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Medication Safety</a>
+            </li>
+            <li>
+              National Institutes of Health — <a href="https://www.nhlbi.nih.gov/health/heart-healthy-living/medication-adherence" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Medication Adherence</a>
+            </li>
+          </ul>
+          <p className="mt-3 text-xs text-slate-500">
+            <strong>Medical Disclaimer:</strong> This content is for informational purposes only and is not medical advice.
+            Always consult a licensed healthcare provider before making changes to your medication routine.
+            In an emergency, contact your local emergency services immediately.
+          </p>
         </div>
 
         <p className="mt-10 text-sm text-slate-500">

@@ -45,6 +45,14 @@ export default function DrugInteractionsPage() {
           Drug Interactions: What They Are and How to Check for Them
         </h1>
 
+        <div className="mt-3 flex flex-wrap items-center gap-3 text-sm text-slate-500">
+          <span>By <strong className="text-slate-700">Chirag Koshti</strong>, Founder of Kynthai</span>
+          <span>·</span>
+          <span>Last updated: December 2, 2026</span>
+          <span>·</span>
+          <span>Reviewed for medical accuracy</span>
+        </div>
+
         <p className="mt-4 text-lg leading-relaxed text-slate-600">
           Drug interactions occur when two or more medications affect each other's effectiveness or
           cause harmful side effects. They are a leading cause of adverse drug events, especially for
@@ -157,6 +165,26 @@ export default function DrugInteractionsPage() {
               View pricing
             </Link>
           </div>
+        </div>
+
+        <div className="mt-10 rounded-lg border border-slate-200 bg-slate-50 p-5 text-sm text-slate-600">
+          <p className="font-semibold text-slate-700">Sources &amp; References</p>
+          <ul className="mt-2 list-disc pl-5 space-y-1">
+            <li>
+              FDA — <a href="https://www.fda.gov/drugs/drug-interactions-labeling/drug-interactions-what-you-should-know" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Drug Interactions: What You Should Know</a>
+            </li>
+            <li>
+              NIH National Library of Medicine — <a href="https://medlineplus.gov/drugreactions.html" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Drug Reactions and Interactions</a>
+            </li>
+            <li>
+              CDC — <a href="https://www.cdc.gov/medicationsafety/index.html" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Medication Safety</a>
+            </li>
+          </ul>
+          <p className="mt-3 text-xs text-slate-500">
+            <strong>Medical Disclaimer:</strong> This content is for informational purposes only and is not medical advice.
+            Always consult a licensed healthcare provider or pharmacist before making changes to your medication routine.
+            In an emergency, contact your local emergency services immediately.
+          </p>
         </div>
 
         <p className="mt-10 text-sm text-slate-500">
