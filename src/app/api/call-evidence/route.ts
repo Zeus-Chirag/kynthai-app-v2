@@ -9,6 +9,7 @@ import {
 } from '@/lib/api-helpers';
 import { logAudit } from '@/lib/auth';
 import { sendNotification } from '@/lib/notifications';
+import { logger } from '@/lib/logger';
 
 export const dynamic = 'force-dynamic';
 
@@ -45,11 +46,22 @@ export async function POST(req: NextRequest) {
   const outcome = body.outcome;
   const duration = Number(body.callDurationSeconds) || 0;
 
+  // Preserve any pre-existing notes (e.g. booking/clinical notes) by appending
+  // the call summary instead of overwriting Appointment.notes.
+  const appendNotes = (existing: string | null | undefined, addition: string) => {
+    const base = (existing ?? '').trim();
+    return base ? `${base}\n${addition}` : addition;
+  };
+  const recordingConsented = body.recordingConsented === true;
+  const consentVersion = typeof body.consentVersion === 'string' ? body.consentVersion.trim().slice(0, 32) : null;
+  const rating = Number.isFinite(Number(body.rating)) ? Math.max(1, Math.min(5, Number(body.rating))) : null;
+  const note = typeof body.note === 'string' ? body.note.trim().slice(0, 4000) : null;
+
   // ── Patient no-show: doctor confirms patient didn't join ──────────────
   if (outcome === 'patient_no_show' && isDoctor) {
     await db.appointment.update({
       where: { id: appt.id },
-      data: { status: 'cancelled', notes: `Patient no-show (${duration}s)` },
+      data: { status: 'cancelled', notes: appendNotes(appt.notes, `Patient no-show (${duration}s)`) },
     });
     await db.payout
       .updateMany({
@@ -77,7 +89,7 @@ export async function POST(req: NextRequest) {
   if (outcome === 'doctor_no_show' && isPatient) {
     await db.appointment.update({
       where: { id: appt.id },
-      data: { status: 'cancelled', notes: `Doctor no-show (${duration}s)` },
+      data: { status: 'cancelled', notes: appendNotes(appt.notes, `Doctor no-show (${duration}s)`) },
     });
 
     // Auto refund
@@ -109,15 +121,36 @@ export async function POST(req: NextRequest) {
 
   // ── Both joined: evidence recorded, payout can proceed ────────────────
   if (outcome === 'both_joined') {
+    // Persist post-call closure data (rating + note) onto the appointment so
+    // it survives for the doctor's record. Best-effort; never block evidence.
+    try {
+      const summary = [
+        `Call duration: ${duration}s`,
+        `Recording consented: ${recordingConsented}`,
+        consentVersion ? `Consent version: ${consentVersion}` : null,
+        rating ? `Rating: ${rating}/5` : null,
+        note ? `Note: ${note}` : null,
+      ]
+        .filter(Boolean)
+        .join(' | ');
+      await db.appointment.update({
+        where: { id: appt.id },
+        data: { notes: appendNotes(appt.notes, summary) },
+      });
+    } catch (e) {
+      logger.phiSafeError(e, 'call-evidence.persist');
+    }
+
     await logAudit(
       user.id,
       'call.evidence',
-      `appt=${appt.id} duration=${duration}s bothJoined=true`
+      `appt=${appt.id} duration=${duration}s bothJoined=true recordingConsented=${recordingConsented} consentVersion=${consentVersion ?? 'none'} rating=${rating ?? 'none'}`
     );
     return jsonOk({
       status: 'evidence_recorded',
       callDurationSeconds: duration,
       minimumMet: duration >= 300,
+      recordingConsented,
     });
   }
 

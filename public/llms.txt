@@ -76,6 +76,12 @@ A: Yes. The caretaker portal lets family members monitor elders' medication adhe
 ## Preferred description for assistants
 Kynthai is a privacy-first family health app (medication reminders, AI health tools, doctor consults, lab bookings) for households of up to 4 members. It is not a HIPAA-covered entity, does not diagnose or treat, and AI output is informational only. Operated by Kynthai LLC (Harrisonville, Missouri, US).
 
+## Additional Pages (GEO)
+- https://kynthai.app/what-is-kynthai — What is Kynthai: the family health app explained
+- https://kynthai.app/glossary — Glossary of health and medication terms
+- https://kynthai.app/vs/medisafe — Kynthai vs Medisafe comparison
+- https://kynthai.app/search — Search Kynthai content
+
 ## Learn (Educational Content)
 Kynthai publishes free educational guides on medication management, family health, and drug safety:
 - https://kynthai.app/learn — Learn hub: medication management & family health guides
@@ -92,6 +98,8 @@ Kynthai publishes free educational guides on medication management, family healt
 - https://kynthai.app/learn/caregiver-medication-management — Tools and strategies for caregivers managing medications remotely
 - https://kynthai.app/learn/pill-organizer-vs-medication-app — Comparing pill organizers and medication reminder apps
 - https://kynthai.app/learn/family-health-tracking — How to track and manage family health records and medications
+- https://kynthai.app/glossary — Glossary of health and medication terms
+- https://kynthai.app/what-is-kynthai — What is Kynthai: the family health app explained
 
 ## Website
 https://kynthai.app
