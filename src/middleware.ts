@@ -421,6 +421,15 @@ export default async function middleware(req: NextRequest): Promise<NextResponse
 
   let { pathname } = req.nextUrl;
 
+  // ── SEO: redirect www.kynthai.app → kynthai.app (fixes 5xx on www subdomain) ──
+  const host = req.headers.get('host') ?? '';
+  if (host.startsWith('www.')) {
+    const url = req.nextUrl.clone();
+    url.host = host.replace(/^www\./, '');
+    url.protocol = 'https:';
+    return NextResponse.redirect(url, 301);
+  }
+
   // ── API versioning: transparently rewrite /api/v1/* to /api/* ─────────
   // This allows consuming /api/v1/doctors, /api/v1/medications, etc.
   // while keeping the current route handlers at their existing paths.
