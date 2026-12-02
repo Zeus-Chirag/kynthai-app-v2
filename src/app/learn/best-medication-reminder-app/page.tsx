@@ -213,6 +213,8 @@ export default function Page() {
         <p className="font-semibold text-slate-900">Related</p>
         <ul className="mt-2 space-y-1">
           <li><Link className="text-emerald-700 underline" href="/learn/best-medication-reminder-app-for-elderly-parents">Best medication reminder app for elderly parents</Link></li>
+          <li><Link className="text-emerald-700 underline" href="/learn/when-a-parent-refuses-medication">When a parent refuses medication</Link></li>
+          <li><Link className="text-emerald-700 underline" href="/learn/sharing-medication-care-with-siblings">Sharing medication care with siblings</Link></li>
           <li><Link className="text-emerald-700 underline" href="/vs/medisafe">Kynthai vs Medisafe</Link></li>
           <li><Link className="text-emerald-700 underline" href="/learn/medication-reminders">How medication reminders improve adherence</Link></li>
           <li><Link className="text-emerald-700 underline" href="/what-is-kynthai">What is Kynthai?</Link></li>
