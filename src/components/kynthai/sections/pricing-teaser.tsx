@@ -39,7 +39,7 @@ function PricingTeaser({
       features: [
         '1 member profile',
         'Up to 10 medications',
-        '5 AI chats / day',
+        '3 AI chats / day',
         'All smart reminders',
         'Medicine interaction checker',
       ],

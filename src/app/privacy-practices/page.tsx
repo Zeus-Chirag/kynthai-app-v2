@@ -5,7 +5,7 @@ import { LegalLayout } from '@/components/kynthai/legal/privacy-policy'
 import nppData from './npp-content.json'
 
 export const metadata: Metadata = {
-  title: 'Privacy Practices | Kynthai',
+  title: { absolute: 'Privacy Practices | Kynthai' },
   description: 'How Kynthai collects, uses, and protects your health data.',
 }
 

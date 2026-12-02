@@ -1,8 +1,10 @@
 # Kynthai — AI-Powered Family Health, Connected Care
 
-Operated by Kynthai LLC (Harrisonville, Missouri, United States). LinkedIn: https://www.linkedin.com/company/kynthai/
+Operated by Kynthai LLC, 117 S Lexington St, Suite 100, Harrisonville, Missouri 64701, United States. LinkedIn: https://www.linkedin.com/company/kynthai/
 
 Last updated: 2026-12-02
+
+Disambiguation: this is Kynthai LLC, the company behind the kynthai.app family health app. The word "kynthai" is also a Pnar/Khasi term from Meghalaya, India, with no connection to this company.
 
 Kynthai is a family-first AI health app designed for households in supported markets (doctor consults and lab bookings depend on local partner availability). It combines medication adherence, drug-safety intelligence, doctor consults, and lab bookings — purpose-built for families where one person often manages health for 2–4 family members.
 
@@ -94,5 +96,7 @@ Kynthai publishes free educational guides on medication management, family healt
 ## Website
 https://kynthai.app
 
+Key pages: /what-is-kynthai (definition page), /about (company facts), /pricing (plans), /features, /faq, /learn/best-medication-reminder-app (head-to-head buying guide), /learn/best-medication-reminder-app-for-elderly-parents (elderly-parents guide), /learn/medication-reminders, /vs/medisafe (dated comparison), /llms-full.txt (this detail in one file).
+
 ## Support
-Email: hello@kynthai.app | AI incidents: ai-incidents@kynthai.app | Legal: legal@kynthai.app
+Email: support@kynthai.app | Privacy requests: privacy@kynthai.app

@@ -59,6 +59,9 @@ export function LandingFooter() {
             
               <a href="https://www.appgeolist.com" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border text-muted-foreground transition-colors hover:text-foreground hover:border-foreground/20" aria-label="AppGeoList">
                 <img src="https://www.appgeolist.com/assets/badge-light.svg" alt="Listed on AppGeoList" width="24" height="24" />
+              </a>
+              <a href="https://smollaunch.com/products/kynthai-1/submissions/new" target="_blank" rel="noopener noreferrer" className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border text-muted-foreground transition-colors hover:text-foreground hover:border-foreground/20" aria-label="SmolLaunch">
+                <img src="https://smollaunch.com/badges/featured.svg" alt="Featured on SmolLaunch" width="48" height="12" />
               </a></div>
           </div>
 
@@ -113,10 +116,10 @@ export function LandingFooter() {
           <div className="space-y-1 flex-1 min-w-0">
             <p suppressHydrationWarning>© {new Date().getFullYear()} Kynthai™. All rights reserved.</p>
             <p className="text-[10px] leading-relaxed">
-              Kynthai Health Technologies
+              Kynthai LLC
             </p>
             <p className="text-[10px] leading-relaxed">
-              Kynthai and the Kynthai logo are trademarks of Kynthai Health Technologies (pending). All
+              Kynthai and the Kynthai logo are trademarks of Kynthai LLC (pending). All
               other trademarks, service marks, and trade names are the property of their respective
               owners.
             </p>

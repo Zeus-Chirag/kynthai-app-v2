@@ -8,7 +8,7 @@ import { StructuredData } from '@/components/structured-data'
 export const metadata: Metadata = {
   title: 'Download Kynthai for Android',
   description:
-    'Current production Android APK — reliable medication reminders and notifications when the app is closed.',
+    'Kynthai runs in the browser today. The Android build is in progress; add Kynthai to your Home Screen for dose alerts in the meantime.',
   alternates: { canonical: 'https://kynthai.app/download' },
   openGraph: {
     title: 'Download Kynthai for Android',
@@ -30,11 +30,11 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 }
 
-// Prefer an externally-hosted binary (GitHub Release, R2/S3) via
-// NEXT_PUBLIC_APK_URL so the ~5 MB APK/AAB no longer needs to live in the
-// public git repo. Falls back to the committed /downloads/ path so the page
-// keeps working until the external host + env var are in place.
-const APK = process.env.NEXT_PUBLIC_APK_URL || '/downloads/kynthai-android.apk'
+// The Android binary is hosted externally (GitHub Release, R2/S3) and wired in
+// through NEXT_PUBLIC_APK_URL. When that variable is absent there is no build to
+// hand out, so the page must say so rather than link to a file that 404s.
+const APK = (process.env.NEXT_PUBLIC_APK_URL || '').trim()
+const HAS_APK = APK.length > 0
 
 export default function DownloadPage() {
   return (
@@ -66,14 +66,26 @@ export default function DownloadPage() {
           </p>
         </div>
 
-        <a
-          href={APK}
-          download="Kynthai-android.apk"
-          className="flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-4 text-base font-semibold text-white shadow-md hover:bg-emerald-700"
-        >
-          <Download className="h-5 w-5" />
-          Download Android APK
-        </a>
+        {HAS_APK ? (
+          <a
+            href={APK}
+            download="Kynthai-android.apk"
+            className="flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-4 text-base font-semibold text-white shadow-md hover:bg-emerald-700"
+          >
+            <Download className="h-5 w-5" />
+            Download Android APK
+          </a>
+        ) : (
+          <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900 leading-relaxed">
+            <p className="font-semibold">No Android download yet</p>
+            <p className="mt-1">
+              An Android build exists internally but is not signed or published, so there is no
+              installable file to hand out. Kynthai works in the browser today: open{' '}
+              <Link href="/app" className="underline font-medium">the app</Link>, then use your
+              browser menu and <strong>Add to Home Screen</strong> to get an icon and dose alerts.
+            </p>
+          </div>
+        )}
 
         <ul className="space-y-3 text-sm text-slate-700">
           <li className="flex gap-3 rounded-xl border border-emerald-100 bg-white p-3">

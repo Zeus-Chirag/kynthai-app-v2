@@ -26,7 +26,7 @@ export const HOME_FAQS: readonly FaqEntry[] = [
   },
   {
     q: 'What do paid plans cost?',
-    a: 'Standard pricing in USD is $19.99/mo for Individual and $39.99/mo for Family, excluding taxes. New subscribers may get a launch rate of $9.99/mo (Individual) or $19.99/mo (Family) for the first 3 months, then standard pricing — the renewal price is shown before checkout. Founding members keep the rate they subscribed at. Cancel from your account when billing is active.',
+    a: 'Standard pricing is charged in USD and excludes taxes: Plus is $19.99/month or $119/year, and Family Pro is $39.99/month or $249/year. New monthly subscribers may get a launch rate of $9.99/month (Plus) or $19.99/month (Family Pro) for the first 3 months, then standard monthly pricing — the renewal price is shown before checkout. Founding members keep the rate they subscribed at. Cancel from your account when billing is active.',
   },
   {
     q: 'Are doctors on the platform verified?',
@@ -64,5 +64,9 @@ export const FAQ_PAGE_ENTRIES: readonly FaqEntry[] = [
   {
     q: 'iPhone support?',
     a: 'Use Safari → Add to Home Screen for the best web experience. A full App Store build with APNs is a separate release path.',
+  },
+  {
+    q: 'Which countries can use Kynthai?',
+    a: 'The web app runs in a browser wherever the site is reachable, including India and other countries outside the United States. Paid plans are billed in USD. Doctor video consultations and lab sample collection depend on local partners and are not available in every country, so the app only shows those services where they work.',
   },
 ]

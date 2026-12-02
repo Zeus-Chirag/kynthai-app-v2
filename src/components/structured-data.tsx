@@ -11,9 +11,15 @@ import type { FaqEntry } from '@/components/kynthai/faq-data'
 
 const BASE_URL = 'https://kynthai.app'
 
+const KYNTHAI_CONTACT = {
+  email: 'privacy@kynthai.app',
+} as const
+
 // Only list profiles that actually exist. Empty until official social profiles
 // are live; never invent or infer social URLs.
-const SOCIAL_PROFILES = [] as const
+const SOCIAL_PROFILES = ['https://www.linkedin.com/company/kynthai/'] as const
+
+const LAST_CONTENT_UPDATE = '2026-12-01'
 
 const WEBSITE_SCHEMA = {
   '@context': 'https://schema.org',
@@ -32,7 +38,7 @@ const WEBAPP_SCHEMA = {
   name: 'Kynthai',
   alternateName: 'Kynthai Health',
   description:
-    "Your family's connected health companion — medication reminder app with smart reminders, doctor consultations, lab tests, and family care.",
+    "Your family's connected health companion for smart reminders, doctor consultations, lab tests, and family care.",
   url: BASE_URL,
   applicationCategory: 'HealthApplication',
   operatingSystem: 'iOS, Android, Web',
@@ -41,17 +47,31 @@ const WEBAPP_SCHEMA = {
     { '@type': 'Offer', name: 'Free Plan', price: '0', priceCurrency: 'USD' },
     {
       '@type': 'Offer',
-      name: 'Individual Plan',
+      name: 'Plus (monthly)',
       price: '19.99',
       priceCurrency: 'USD',
       billingIncrement: 'P1M',
     },
     {
       '@type': 'Offer',
-      name: 'Family Plan',
+      name: 'Plus (annual)',
+      price: '119.00',
+      priceCurrency: 'USD',
+      billingIncrement: 'P1Y',
+    },
+    {
+      '@type': 'Offer',
+      name: 'Family Pro (monthly)',
       price: '39.99',
       priceCurrency: 'USD',
       billingIncrement: 'P1M',
+    },
+    {
+      '@type': 'Offer',
+      name: 'Family Pro (annual)',
+      price: '249.00',
+      priceCurrency: 'USD',
+      billingIncrement: 'P1Y',
     },
   ],
   availableOnDemand: true,
@@ -70,7 +90,7 @@ const SOFTWARE_APP_SCHEMA = {
   operatingSystem: 'iOS, Android, Web',
   softwareVersion: '2.0.0',
   description:
-    "Kynthai is a medication reminder app — privacy-first family health app with smart medication reminders, doctor consultations, lab test booking, and AI-guided health information.",
+    "Privacy-first family health app with smart medication reminders, doctor consultations, lab test booking, and AI-guided health information.",
   url: BASE_URL,
   downloadUrl: `${BASE_URL}/download`,
   offers: {
@@ -98,25 +118,24 @@ const ORG_SCHEMA = {
   '@type': 'Organization',
   '@id': `${BASE_URL}/#organization`,
   name: 'Kynthai',
-  legalName: 'Kynthai LLC',
   description:
-    'Kynthai is a medication reminder app that connects patients, families, doctors, and labs in one privacy-first care experience across supported markets.',
+    'Kynthai connects patients, families, doctors, and labs in one privacy-first care experience across supported markets.',
   url: BASE_URL,
   logo: `${BASE_URL}/icon-512.png`,
+  ...KYNTHAI_CONTACT,
+  legalName: 'Kynthai LLC',
+  disambiguatingDescription:
+    'Kynthai LLC is a family health software company in Harrisonville, Missouri. The word kynthai is also a Pnar and Khasi term from Meghalaya, India, and is unrelated to this company.',
   address: {
     '@type': 'PostalAddress',
+    streetAddress: '117 S Lexington St, Suite 100',
     addressLocality: 'Harrisonville',
     addressRegion: 'MO',
+    postalCode: '64701',
     addressCountry: 'US',
   },
-  founder: {
-    '@type': 'Person',
-    name: 'Chirag Koshti',
-  },
-  brand: {
-    '@type': 'Brand',
-    name: 'Kynthai',
-  },
+  founder: { '@type': 'Person', name: 'Chirag Koshti' },
+  brand: { '@type': 'Brand', name: 'Kynthai' },
   contactPoint: [
     {
       '@type': 'ContactPoint',
@@ -132,17 +151,7 @@ const ORG_SCHEMA = {
     },
   ],
   foundingDate: '2025',
-  slogan: "Your family's health, connected.",
-  areaServed: 'Worldwide',
-  serviceType: [
-    'Medication reminders',
-    'Medication adherence tracking',
-    'Doctor consultations',
-    'Lab test booking',
-    'Family health management',
-    'AI health information',
-  ],
-  sameAs: ['https://www.linkedin.com/company/kynthai/'],
+  ...(SOCIAL_PROFILES.length ? { sameAs: [...SOCIAL_PROFILES] } : {}),
   knowsAbout: [
     'Medication Adherence',
     'Family Health Management',
@@ -183,59 +192,35 @@ function breadcrumbSchema(pathname: string) {
   }
 }
 
-const WEBPAGE_TITLES: Record<string, string> = {
-  '/': "Kynthai — Medication Reminder App for Families | Pill & Medicine Tracker",
-  '/about': 'About Kynthai',
-  '/features': 'Kynthai features',
-  '/pricing': 'Kynthai pricing',
-  '/download': 'Download Kynthai for Android',
-  '/faq': 'Frequently asked questions — Kynthai',
-  '/contact': 'Contact Kynthai',
-  '/medical-disclaimer': 'Medical disclaimer — Kynthai',
-}
+type PageType = 'WebPage' | 'Article' | 'CollectionPage' | 'AboutPage' | 'ContactPage'
 
-const WEBPAGE_DESCRIPTIONS: Record<string, string> = {
-  '/': 'AI-powered medication reminder app for families — smart pill reminders, doctor consults, lab tests & family health management. Free to start.',
-  '/about':
-    'Kynthai is a health companion for patients, families, doctors, and labs — medication reminders, care coordination, and clear clinical alerts.',
-  '/features':
-    'Medication reminders, family care, doctor consults, lab bookings, and clinical notifications in one health app.',
-  '/pricing':
-    'Kynthai pricing plans — Free, Individual, and Family health management plans for families managing care together.',
-  '/download':
-    'Current production Android APK — reliable medication reminders and notifications when the app is closed.',
-  '/faq': 'Common questions about Kynthai medication reminders, notifications, the Android app, and accounts.',
-  '/contact': 'Contact Kynthai support and privacy team.',
-  '/medical-disclaimer': 'Kynthai provides health information, not medical advice.',
-}
-
-function webPageSchema(
-  pathname: string,
-  options?: { title?: string; description?: string; type?: string },
-) {
+function webPageSchema(pathname: string, pageType: PageType = 'WebPage') {
   const normalizedPath = normalizePathname(pathname)
   const url = `${BASE_URL}${normalizedPath}`
   const isFaq = normalizedPath === '/faq'
-  const type = options?.type || 'WebPage'
 
   return {
     '@context': 'https://schema.org',
-    '@type': type,
+    '@type': pageType,
     '@id': `${url || BASE_URL}#webpage`,
-    name:
-      options?.title ||
-      WEBPAGE_TITLES[normalizedPath || '/'] ||
-      "Kynthai — Your family's health, connected.",
-    description:
-      options?.description ||
-      WEBPAGE_DESCRIPTIONS[normalizedPath || '/'] ||
-      'Smart reminders, doctor consultations, and lab tests—all in one place.',
+    name: isFaq ? 'Frequently asked questions — Kynthai' : "Kynthai — Your family's health, connected.",
+    description: isFaq
+      ? 'Common questions about Kynthai medication reminders, notifications, the Android app, and accounts.'
+      : 'Smart reminders, doctor consultations, and lab tests—all in one place.',
     url: url || BASE_URL,
     inLanguage: 'en',
     isAccessibleForFree: true,
     accessibilitySummary:
       'Designed for keyboard navigation and screen readers; accessibility is an ongoing effort.',
     isPartOf: { '@id': `${BASE_URL}/#website` },
+    datePublished: '2025-01-01',
+    dateModified: LAST_CONTENT_UPDATE,
+    ...(pageType === 'Article'
+      ? {
+          author: { '@type': 'Organization', name: 'Kynthai', url: BASE_URL },
+          publisher: { '@id': `${BASE_URL}/#organization` },
+        }
+      : {}),
     speakable: {
       '@type': 'SpeakableSpecification',
       cssSelector: ['h1', '[data-speakable]'],
@@ -267,12 +252,8 @@ interface StructuredDataProps {
   includeSiteIdentity?: boolean
   /** Adds route-specific WebPage and breadcrumb schema. */
   pathname?: string
-  /** Override the WebPage name. */
-  title?: string
-  /** Override the WebPage description. */
-  description?: string
-  /** Override the WebPage @type (e.g. AboutPage, ContactPage). */
-  pageType?: string
+  /** Page entity type: Article for guides, CollectionPage for hubs. */
+  pageType?: PageType
   /** Include only FAQs that are actually rendered on this route. */
   faqEntries?: readonly FaqEntry[]
 }
@@ -280,9 +261,7 @@ interface StructuredDataProps {
 export function StructuredData({
   includeSiteIdentity = true,
   pathname,
-  title,
-  description,
-  pageType,
+  pageType = 'WebPage',
   faqEntries,
 }: StructuredDataProps) {
   const schemas: Record<string, unknown>[] = includeSiteIdentity
@@ -290,10 +269,7 @@ export function StructuredData({
     : []
 
   if (pathname) {
-    schemas.push(
-      webPageSchema(pathname, { title, description, type: pageType }),
-      breadcrumbSchema(pathname),
-    )
+    schemas.push(webPageSchema(pathname, pageType), breadcrumbSchema(pathname))
   }
 
   if (pathname && faqEntries?.length) {
@@ -319,13 +295,12 @@ export function StructuredData({
 export function usePageStructuredData(
   pathname: string,
   faqEntries: readonly FaqEntry[] = [],
-  options?: { title?: string; description?: string; type?: string },
 ) {
   return {
     webApp: WEBAPP_SCHEMA,
     org: ORG_SCHEMA,
     breadcrumb: breadcrumbSchema(pathname),
-    webpage: webPageSchema(pathname, options),
+    webpage: webPageSchema(pathname),
     faq: faqEntries.length ? faqSchema(pathname, faqEntries) : null,
   }
 }
