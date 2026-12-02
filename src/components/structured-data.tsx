@@ -32,55 +32,6 @@ const WEBSITE_SCHEMA = {
   publisher: { '@id': `${BASE_URL}/#organization` },
 } as const
 
-const WEBAPP_SCHEMA = {
-  '@context': 'https://schema.org',
-  '@type': 'WebApplication',
-  '@id': `${BASE_URL}/#webapp`,
-  name: 'Kynthai',
-  alternateName: 'Kynthai Health',
-  description:
-    "Your family's connected health companion for smart reminders, doctor consultations, lab tests, and family care.",
-  url: BASE_URL,
-  applicationCategory: 'HealthApplication',
-  operatingSystem: 'iOS, Android, Web',
-  softwareVersion: '2.0.0',
-  offers: [
-    { '@type': 'Offer', name: 'Free Plan', price: '0', priceCurrency: 'USD' },
-    {
-      '@type': 'Offer',
-      name: 'Plus (monthly)',
-      price: '19.99',
-      priceCurrency: 'USD',
-      billingIncrement: 'P1M',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Plus (annual)',
-      price: '119.00',
-      priceCurrency: 'USD',
-      billingIncrement: 'P1Y',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Family Pro (monthly)',
-      price: '39.99',
-      priceCurrency: 'USD',
-      billingIncrement: 'P1M',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Family Pro (annual)',
-      price: '249.00',
-      priceCurrency: 'USD',
-      billingIncrement: 'P1Y',
-    },
-  ],
-  availableOnDemand: true,
-  inLanguage: ['en'],
-  author: { '@id': `${BASE_URL}/#organization` },
-  publisher: { '@id': `${BASE_URL}/#organization` },
-} as const
-
 const SOFTWARE_APP_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
@@ -94,12 +45,13 @@ const SOFTWARE_APP_SCHEMA = {
     "Privacy-first family health app with smart medication reminders, doctor consultations, lab test booking, and AI-guided health information.",
   url: BASE_URL,
   downloadUrl: `${BASE_URL}/download`,
-  offers: {
-    '@type': 'Offer',
-    price: '0',
-    priceCurrency: 'USD',
-    description: 'Free to start; paid plans available.',
-  },
+  offers: [
+    { '@type': 'Offer', name: 'Free Plan', price: '0', priceCurrency: 'USD' },
+    { '@type': 'Offer', name: 'Plus (monthly)', price: '19.99', priceCurrency: 'USD', billingIncrement: 'P1M' },
+    { '@type': 'Offer', name: 'Plus (annual)', price: '119.00', priceCurrency: 'USD', billingIncrement: 'P1Y' },
+    { '@type': 'Offer', name: 'Family Pro (monthly)', price: '39.99', priceCurrency: 'USD', billingIncrement: 'P1M' },
+    { '@type': 'Offer', name: 'Family Pro (annual)', price: '249.00', priceCurrency: 'USD', billingIncrement: 'P1Y' },
+  ],
   featureList: [
     'Smart medication reminders',
     'Doctor consultations',
@@ -329,7 +281,7 @@ export function StructuredData({
   faqEntries,
 }: StructuredDataProps) {
   const schemas: Record<string, unknown>[] = includeSiteIdentity
-    ? [WEBSITE_SCHEMA, WEBAPP_SCHEMA, SOFTWARE_APP_SCHEMA, ORG_SCHEMA, HOWTO_SCHEMA]
+    ? [WEBSITE_SCHEMA, SOFTWARE_APP_SCHEMA, ORG_SCHEMA, HOWTO_SCHEMA]
     : []
 
   if (pathname) {
@@ -361,7 +313,6 @@ export function usePageStructuredData(
   faqEntries: readonly FaqEntry[] = [],
 ) {
   return {
-    webApp: WEBAPP_SCHEMA,
     org: ORG_SCHEMA,
     breadcrumb: breadcrumbSchema(pathname),
     webpage: webPageSchema(pathname),
