@@ -20,14 +20,7 @@ export function isDemoLoginEnabled(): boolean {
   // It is part of the public product demo, so it is ON by default; a deployment
   // that does not want it can set NEXT_PUBLIC_ENABLE_DEMO_LOGIN=false.
   const explicit = process.env.NEXT_PUBLIC_ENABLE_DEMO_LOGIN
-  if (explicit === 'false') return false
-  if (explicit === 'true') return true
-  // Hydration-safe: this is called from client components, so we must only
-  // read values that Next.js inlines into the client bundle. NODE_ENV and
-  // NEXT_PUBLIC_* are inlined on both server and client, so they stay
-  // consistent (no React #418 mismatch). VERCEL_ENV is NOT inlined client-side
-  // (it's undefined in the browser), so relying on it would desync SSR/client.
-  return process.env.NODE_ENV !== 'production'
+  return explicit !== 'false'
 }
 
 /**
