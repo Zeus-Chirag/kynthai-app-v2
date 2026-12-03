@@ -55,7 +55,7 @@ export default function LegalPage() {
           </ul>
 
           <p suppressHydrationWarning className="mt-8 text-center text-[11px] text-muted-foreground">
-            © {new Date().getFullYear()} Kynthai™. All rights reserved.
+            © {new Date().getFullYear()} Kynthai.
           </p>
         </main>
       </div>

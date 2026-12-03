@@ -804,7 +804,6 @@ export function TermsOfService() {
       <p>
         <strong>Trademarks.</strong> &quot;Kynthai&quot; and the Kynthai logo are
         trademarks of Kynthai LLC (trademark registration pending).
-        The ™ symbol denotes a claimed trademark; it does not imply registration.
         All other trademarks, service marks, trade names, product names, and
         logos appearing in the service are the property of their respective
         owners. Use of these marks does not imply endorsement, sponsorship, or

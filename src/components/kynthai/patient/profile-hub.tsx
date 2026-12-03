@@ -767,7 +767,7 @@ export function ProfileHub({
           <a href="/about" className="hover:text-foreground hover:underline">About KynthAI</a>
         </div>
         <p suppressHydrationWarning className="mt-2 text-[0.6875rem] text-muted-foreground">
-          © {new Date().getFullYear()} Kynthai™. All rights reserved.
+          © {new Date().getFullYear()} Kynthai.
         </p>
       </div>
 
