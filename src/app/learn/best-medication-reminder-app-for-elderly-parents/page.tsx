@@ -188,6 +188,14 @@ export default function BestAppForElderlyParentsPage() {
           ·{' '}
           <Link className="text-emerald-700 underline" href="/learn/family-health-management">
             Family Health Management
+          </Link>{' '}
+          ·{' '}
+          <Link className="text-emerald-700 underline" href="/learn/when-a-parent-refuses-medication">
+            When a Parent Refuses Medication
+          </Link>{' '}
+          ·{' '}
+          <Link className="text-emerald-700 underline" href="/learn/sharing-medication-care-with-siblings">
+            Sharing Care with Siblings
           </Link>
         </p>
       </main>
