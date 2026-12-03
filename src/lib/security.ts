@@ -79,7 +79,8 @@ export function sanitizeText(input: unknown, maxLen = 1000): string {
 }
 
 // ── Rate limiting — re-exported from rate-limit.ts (single source of truth) ──
-export { rateLimit, rateLimitProduction, getIp } from '@/lib/rate-limit'
+export { rateLimit, getIp } from '@/lib/rate-limit'
+export { rateLimitProduction } from '@/lib/rate-limit-redis'
 
 // ── Password strength ──────────────────────────────────────────────────
 const SPECIAL_RE = /[!@#$%^&*()_+\-=\[\]{}|;:',.<>?]/

@@ -33,8 +33,8 @@ import {
   getIp,
   rateLimit,
   rateLimitWithInfo,
-  rateLimitProduction,
 } from './rate-limit';
+import { rateLimitProduction } from './rate-limit-redis';
 import { Ratelimit } from '@upstash/ratelimit';
 
 interface MockRatelimitInstance {
