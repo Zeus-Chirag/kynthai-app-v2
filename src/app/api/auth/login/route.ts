@@ -21,6 +21,7 @@ import { isUserBlocked } from '@/lib/fraud-guard';
 import { getSupabaseProfile } from '@/lib/supabase/sync';
 import { db } from '@/lib/db';
 import { logger } from '@/lib/logger';
+import { DEMO_LOGIN_PASSWORD, isDemoLoginAccount } from '@/lib/demo-accounts';
 export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
@@ -74,8 +75,26 @@ export async function POST(req: NextRequest) {
 
     // Retire the historical publicly shipped seed password on deployed hosts.
     // This protects existing seeded accounts without changing real passwords.
-    if (process.env.NODE_ENV === 'production' && password === 'Demo@2024') {
+    // The seeded demo identities are the one exception: the public product demo
+    // signs in with them, so they keep that password. Real accounts — including
+    // staff/admin addresses — are still blocked from using it.
+    if (
+      process.env.NODE_ENV === 'production' &&
+      password === DEMO_LOGIN_PASSWORD &&
+      !isDemoLoginAccount(email)
+    ) {
       return jsonError('Demo credentials are disabled. Reset your password to sign in.', 403, 'DEMO_DISABLED');
+    }
+
+    // Demo sign-in self-heals its own seeded row (allowlisted addresses only),
+    // so the public demo works on a host where the demo data was never seeded.
+    if (isDemoLoginAccount(email)) {
+      try {
+        const { ensureDemoAccount } = await import('@/lib/demo-account-provisioning');
+        await ensureDemoAccount(email);
+      } catch (demoSeedError) {
+        logger.phiSafeError(demoSeedError, 'auth.login.demo-provision');
+      }
     }
 
     // ── Supabase Auth: sign in ──────────────────────────────────────────
@@ -180,6 +199,17 @@ export async function POST(req: NextRequest) {
     // after that they can sign in normally with their own (now free) account.
     // The revoked_sessions row (7-day TTL) keeps stale sessions dead.
     // Family removed check skipped (requires DB access)
+
+    // Demo identities sign in with a public password, so the session must be
+    // tagged demo in the database: that flag is what puts the portal in
+    // read-only demo mode and keeps demo sessions out of admin writes.
+    if (isDemoLoginAccount(user.email) && !user.isDemo) {
+      try {
+        user = await db.user.update({ where: { id: user.id }, data: { isDemo: true } });
+      } catch (demoFlagError) {
+        logger.phiSafeError(demoFlagError, 'auth.login.demo-flag');
+      }
+    }
 
     // Reset lockout on successful login
     await resetLockout(email);

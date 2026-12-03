@@ -16,13 +16,12 @@ export function isDemoEnabled(): boolean {
  * unauthenticated portal bypass used by local previews and middleware.
  */
 export function isDemoLoginEnabled(): boolean {
-  // The auto "Try the demo" sign-in logs into a seeded account with a known
-  // password. On a real production deployment this is an unnecessary
-  // known-credential entry, so it is OFF by default in production and can be
-  // re-enabled only with an explicit opt-in (NEXT_PUBLIC_ENABLE_DEMO_LOGIN).
+  // The "Try the demo" sign-in logs into the seeded, read-only demo identities.
+  // It is part of the public product demo, so it is ON by default; a deployment
+  // that does not want it can set NEXT_PUBLIC_ENABLE_DEMO_LOGIN=false.
   const explicit = process.env.NEXT_PUBLIC_ENABLE_DEMO_LOGIN
-  if (explicit === 'true') return true
   if (explicit === 'false') return false
+  if (explicit === 'true') return true
   // Hydration-safe: this is called from client components, so we must only
   // read values that Next.js inlines into the client bundle. NODE_ENV and
   // NEXT_PUBLIC_* are inlined on both server and client, so they stay

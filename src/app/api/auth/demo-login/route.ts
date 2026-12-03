@@ -6,6 +6,7 @@ import { jsonError, jsonOk, readJson } from '@/lib/api-helpers';
 import { signSessionToken } from '@/lib/session-signing';
 import { setPortalRoleCookie } from '@/lib/portal-role-cookie';
 import { loginSchema } from '@/lib/schemas';
+import { DEMO_LOGIN_PASSWORD, isDemoLoginAccount } from '@/lib/demo-accounts';
 import { logSecurityEvent } from '@/lib/security-audit';
 import { logger } from '@/lib/logger';
 import bcrypt from 'bcryptjs';
@@ -14,13 +15,6 @@ export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   try {
-    // C4: this endpoint is a demo convenience — never let it authenticate
-    // against the live production database. In production, login must go
-    // through the real auth flow only.
-    if (process.env.NODE_ENV === 'production') {
-      return jsonError('Not available in production', 404, 'NOT_FOUND');
-    }
-
     const limited = rateLimit(req, 10, 60000, { globalKey: true });
     if (limited) return limited;
 
@@ -46,6 +40,22 @@ export async function POST(req: NextRequest) {
     }
     const { email, password } = loginResult.data;
     if (!isValidEmail(email)) return jsonError('Valid email is required', 400);
+
+    // Only the seeded demo identities may use this convenience endpoint, and
+    // only with the demo password. Everything else looks like it does not
+    // exist, so the endpoint can't be used to probe live accounts.
+    if (!isDemoLoginAccount(email) || password !== DEMO_LOGIN_PASSWORD) {
+      return jsonError('Not found', 404, 'NOT_FOUND');
+    }
+
+    // Self-heal the seeded row (allowlisted addresses only) so the demo works
+    // on a host where the demo data was never seeded.
+    try {
+      const { ensureDemoAccount } = await import('@/lib/demo-account-provisioning');
+      await ensureDemoAccount(email);
+    } catch (demoSeedError) {
+      logger.phiSafeError(demoSeedError, 'demo-login.provision');
+    }
 
     // ── Local Prisma Auth: verify against local database ──────────────────
     const user = await db.user.findUnique({ where: { email } });
