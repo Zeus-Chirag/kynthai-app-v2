@@ -2747,6 +2747,7 @@ export function DoctorDashboard({ user, profile, isDemo = false }: { user: AuthU
           roomName={joiningCallApptId}
           displayName={resolveDisplayName(user, 'Doctor')}
           identity={user.id}
+          patientId={dashboardData?.appointments?.find((a: any) => String(a?.id) === String(joiningCallApptId))?.patientId}
           role="doctor"
           onEndCall={() => setJoiningCallApptId(null)}
         />
