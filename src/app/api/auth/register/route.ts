@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { logAudit } from '@/lib/auth';
-import {
+import { rateLimitProduction, 
   sanitizeText,
   isValidEmail,
   isValidE164,
@@ -37,6 +37,9 @@ const WEAK_PASSWORDS = new Set([
 export async function POST(req: NextRequest) {
   try {
     const limited = rateLimit(req, 10, 60000, { globalKey: true });
+    if (limited) return limited;
+    const distributed = await rateLimitProduction(req, 10, 60000);
+    if (distributed) return distributed;
     if (limited) return limited;
 
     const csrfErr = await checkCsrf(req);

@@ -1,6 +1,6 @@
 import { NextRequest } from 'next/server';
 import { createServerClient } from '@supabase/ssr';
-import { rateLimit, validatePasswordStrength } from '@/lib/security';
+import { rateLimitProduction,  rateLimit, validatePasswordStrength } from '@/lib/security';
 import { jsonError, jsonOk } from '@/lib/api-helpers';
 import { checkCsrf } from '@/lib/csrf';
 import { logAudit } from '@/lib/auth';
@@ -16,6 +16,9 @@ const ResetSchema = z.object({
 export async function POST(req: NextRequest) {
   try {
     const limited = await rateLimit(req, 5, 60000, { globalKey: true });
+    if (limited) return limited;
+    const distributed = await rateLimitProduction(req, 5, 60000);
+    if (distributed) return distributed;
     if (limited) return limited;
 
     // CSRF protection
