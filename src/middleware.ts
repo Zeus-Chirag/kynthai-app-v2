@@ -274,7 +274,6 @@ function inferResourceId(pathname: string): string | undefined {
 function applyHeaders(res: NextResponse, pathname: string, requestId: string) {
   res.headers.set('X-Content-Type-Options', 'nosniff');
   res.headers.set('X-Frame-Options', 'DENY');
-  res.headers.set('X-XSS-Protection', '1; mode=block');
   res.headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.headers.set('X-Request-Id', requestId);
   res.headers.set('Permissions-Policy', 'camera=(self), microphone=(self), geolocation=(self)');

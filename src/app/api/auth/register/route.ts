@@ -60,7 +60,10 @@ export async function POST(req: NextRequest) {
     const email = sanitizeText(body.email, 254).toLowerCase();
     const password = String(body.password);
     const name = sanitizeText(body.name, 120);
-    const role = body.role || 'patient';
+    // SECURITY: self-registration is patient-only. Doctor/lab/caretaker/admin
+    // roles are granted exclusively through the verified provider onboarding
+    // flow. A client-supplied role is ignored (H4).
+    const role: 'patient' = 'patient';
     const phone = sanitizeText(body.phone, 30);
     if (!isValidE164(phone))
       return jsonError('Phone must be in E.164 format (e.g. +15551234567)', 400);
@@ -154,7 +157,7 @@ export async function POST(req: NextRequest) {
         id: userId,
         email,
         name,
-        role: role || 'patient',
+        role: 'patient',
         phone: phone || null,
         password: passwordHash,
         dateOfBirth: dateOfBirth ? dateOfBirth.toISOString() : null,

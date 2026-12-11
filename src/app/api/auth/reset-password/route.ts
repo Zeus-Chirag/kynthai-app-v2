@@ -61,7 +61,7 @@ export async function POST(req: NextRequest) {
     });
 
     if (error) {
-      return jsonError(error.message || 'Password reset failed', 400, 'RESET_FAILED');
+      return jsonError('Unable to complete this request. Please try again.', 400, 'RESET_FAILED');
     }
 
     // Audit log the password reset
