@@ -349,6 +349,10 @@ function applyHeaders(res: NextResponse, pathname: string, requestId: string) {
         "object-src 'none'",
         // ponytail: only upgrade when actually served over TLS, else this blocks local HTTP
         ...(isHttps ? ['upgrade-insecure-requests'] : []),
+        // M8 (partial): production violations were previously invisible.
+        // Report them so the remaining 'unsafe-inline' surface can be measured
+        // before the nonce migration.
+        "report-uri /api/csp-report",
       ].join('; ')
     : [
         "default-src 'self'",
@@ -369,6 +373,10 @@ function applyHeaders(res: NextResponse, pathname: string, requestId: string) {
 
   res.headers.set('Content-Security-Policy', csp);
   res.headers.set('X-Frame-Options', 'DENY');
+  // Isolate the browsing context from cross-origin windows (spectre-class
+  // hardening). same-origin-allow-popups keeps our own OAuth popups working.
+  res.headers.set('Cross-Origin-Opener-Policy', 'same-origin-allow-popups');
+  res.headers.set('Cross-Origin-Resource-Policy', 'same-origin');
 
   // ponytail: HSTS only over real TLS. Never over plain HTTP — it bricks the
   // origin in browsers (Safari caches the upgrade and can't fall back).

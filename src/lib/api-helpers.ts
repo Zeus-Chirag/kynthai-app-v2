@@ -573,6 +573,12 @@ export async function requireSystemToken(req: NextRequest) {
       emailVerificationToken: null,
       emailVerificationToken_enc: null,
       emailVerificationToken_hash: null,
+      totpSecret: null,
+      totpSecret_enc: null,
+      mfaEnrolledAt: null,
+      mfaLastUsedAt: null,
+      recoveryCodes: null,
+      recoveryCodes_enc: null,
       emailVerificationExpires: null,
     };
     return { response: null, user: systemUser };
